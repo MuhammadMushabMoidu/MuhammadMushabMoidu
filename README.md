@@ -1,15 +1,21 @@
-<h1 align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-portrait-still.png">
-    <img src="./assets/profile-portrait.png" width="640" alt="Muhammad Mushab Moidu — Cybersecurity researcher, penetration tester, and developer. A cartoon portrait smiles and winks inside a gold ring.">
-  </picture>
-</h1>
+<h1 align="center">Muhammad Mushab Moidu</h1>
+
+<p align="center"><strong>Cybersecurity Researcher · Penetration Tester</strong></p>
 
 <p align="center">
-  <a href="https://muhammadmushabmoidu.pages.dev/"><img src="./assets/gold-portfolio.png" width="64" alt="Open my portfolio"></a>
-  <a href="https://github.com/MuhammadMushabMoidu?tab=repositories"><img src="./assets/gold-github.png" width="64" alt="Browse my GitHub repositories"></a>
-  <a href="https://www.linkedin.com/in/muhammad-mushab-moidu/"><img src="./assets/gold-linkedin.png" width="64" alt="Connect on LinkedIn"></a>
-  <a href="mailto:m.mushab313@gmail.com"><img src="./assets/gold-email.png" width="64" alt="Email me"></a>
+  <picture>
+    <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/cartoon-scene-mobile-still.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/cartoon-scene-wide-still.png">
+    <source media="(max-width: 640px)" srcset="./assets/cartoon-scene-mobile.png">
+    <img src="./assets/cartoon-scene-wide.png" width="100%" alt="A cartoon developer looks up from a laptop and waves between two illustrated project windows.">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://muhammadmushabmoidu.pages.dev/"><picture><source media="(max-width: 640px)" srcset="./assets/nav-portfolio-mobile.png"><img src="./assets/nav-portfolio-wide.png" width="23%" alt="Open my portfolio"></picture></a>
+  <a href="https://github.com/MuhammadMushabMoidu?tab=repositories"><picture><source media="(max-width: 640px)" srcset="./assets/nav-github-mobile.png"><img src="./assets/nav-github-wide.png" width="23%" alt="Browse my GitHub repositories"></picture></a>
+  <a href="https://www.linkedin.com/in/muhammad-mushab-moidu/"><picture><source media="(max-width: 640px)" srcset="./assets/nav-linkedin-mobile.png"><img src="./assets/nav-linkedin-wide.png" width="23%" alt="Connect on LinkedIn"></picture></a>
+  <a href="mailto:m.mushab313@gmail.com"><picture><source media="(max-width: 640px)" srcset="./assets/nav-email-mobile.png"><img src="./assets/nav-email-wide.png" width="23%" alt="Email me"></picture></a>
 </p>
 
 <p align="center">
