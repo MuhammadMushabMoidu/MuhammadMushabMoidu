@@ -1,83 +1,53 @@
-<h1><img src="./assets/profile-header.svg" alt="Muhammad Mushab Moidu — Security research and web development" width="920"></h1>
+<h1><img src="./assets/profile-header.svg" width="920" alt="Muhammad Mushab Moidu — Security research and web development"></h1>
 
-I’m **Muhammad Mushab Moidu**, a cybersecurity researcher and web developer based in Kasaragod, Kerala, India. I work on web and network security, build tools for browser-extension review, and develop web apps for live events and training labs.
+I’m **Muhammad Mushab Moidu**, a cybersecurity researcher and web developer from Kasaragod, Kerala. I build browser-extension review tools and real-time web apps, and I put together labs and challenges for hands-on security practice.
 
-[Visit my portfolio](https://muhammadmushabmoidu.pages.dev/) · [View my résumé](https://muhammadmushabmoidu.pages.dev/resume/muhammad-mushab-moidu-resume.pdf) · [Connect on LinkedIn](https://www.linkedin.com/in/muhammad-mushab-moidu/)
+**[Portfolio](https://muhammadmushabmoidu.pages.dev/)** · **[Résumé](https://muhammadmushabmoidu.pages.dev/resume/muhammad-mushab-moidu-resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/muhammad-mushab-moidu/)**
 
-[Projects](#featured-projects) · [Experience](#experience) · [Tools](#tools-i-work-with) · [GitHub activity](#github-activity)
-
-<img src="./assets/section-divider.svg" alt="" width="920">
+[Featured projects](#featured-projects) · [Technical focus](#technical-focus) · [Education](#education-and-credentials) · [Contact](#contact)
 
 ## Featured projects
 
-### [Extsafe](https://github.com/MuhammadMushabMoidu/Extsafe)
+<p align="center">
+  <a href="https://github.com/MuhammadMushabMoidu/Extsafe"><img src="./assets/project-extsafe.svg" width="48%" alt="Extsafe — browser extension review"></a>
+  <a href="https://github.com/MuhammadMushabMoidu/event-score-control"><img src="./assets/project-event-score.svg" width="48%" alt="Event Score Control — live event leaderboards"></a>
+  <br>
+  <a href="https://github.com/MuhammadMushabMoidu/smart-buzzer-system"><img src="./assets/project-smartbuzzer.svg" width="48%" alt="SmartBuzzer — real-time multiplayer quizzes"></a>
+  <a href="https://github.com/MuhammadMushabMoidu/TOP-10-Cryptography-CTF-Challenges"><img src="./assets/project-cryptography.svg" width="48%" alt="Cryptography Challenges — ten hands-on puzzles"></a>
+</p>
 
-An extension review tool that makes requested permissions, site access, and flagged code easier to read. The web scanner reviews extension packages and supported Firefox Add-ons links. The desktop tool reviews extensions already installed on a computer and can export its findings as JSON.
+- **Extsafe** reads extension packages and flags permissions, site access, and code worth a closer look. The web scanner checks packages and supported Firefox Add-ons links. The desktop tool reviews installed extensions and exports findings as JSON. [Open the web scanner](https://muhammadmushabmoidu.github.io/Extsafe/)
+- **Event Score Control** brings rankings, schedules, countdowns, and announcements into one event portal. Organizers can update data from Google Sheets and control which sections the audience sees. `JavaScript` · `Google Sheets`
+- **SmartBuzzer** gives quiz hosts and players separate views. It sends buzzes to the host in real time over Socket.IO. `Node.js` · `Express` · `Socket.IO`
+- **Cryptography Challenges** contains ten CTF puzzles, each with its own folder, from *Cursed Grimoire* to *Abyssal Oracle*.
 
-`JavaScript` · `Python` · `Browser extension manifests` · [Open the scanner](https://muhammadmushabmoidu.github.io/Extsafe/)
+### More projects
 
-### [Event Score Control](https://github.com/MuhammadMushabMoidu/event-score-control)
+- [**MEANWHILE**](https://meanwhils.vercel.app/) is an installable web app for following cybersecurity news and community research. `Next.js` · `React`
+- [**Lina**](https://linahuman.vercel.app/) explores trust, memory, and context through five interactive conversation challenges.
+- [**NetVizor**](https://github.com/MuhammadMushabMoidu/NetVizor) brings network security information into a single Django dashboard. `Python` · `Django`
+- [**FLARE VM OVA**](https://github.com/MuhammadMushabMoidu/FlareVM.ova) documents a preconfigured Windows lab for malware analysis and digital forensics.
+- [**Digital Forensics Fundamentals**](https://muhammadmushabmoidu.github.io/forensic_webinar/) is a web presentation for Abhinav Manoj’s digital forensics webinar.
 
-A control portal for competitions that shows live rankings, schedules, countdowns, and announcements. Organizers update event data in Google Sheets and choose which sections participants can see from a control panel.
+[Browse all repositories](https://github.com/MuhammadMushabMoidu?tab=repositories)
 
-`JavaScript` · `Google Sheets` · `HTML` · `CSS`
+<img src="./assets/section-divider.svg" width="920" alt="">
 
-### [SmartBuzzer](https://github.com/MuhammadMushabMoidu/smart-buzzer-system)
+## Technical focus
 
-A multiplayer quiz buzzer built during R&D at Offenso Hackers Academy. Separate host and player views coordinate each round, with buzzes delivered in real time over Socket.IO.
-
-`Node.js` · `Express` · `Socket.IO`
-
-### [Cryptography Challenges](https://github.com/MuhammadMushabMoidu/TOP-10-Cryptography-CTF-Challenges)
-
-Ten cryptography puzzles for hands-on CTF practice. Each challenge has its own folder, from *Cursed Grimoire* through *Abyssal Oracle*.
-
-### More work
-
-- **[MEANWHILE](https://meanwhils.vercel.app/)** brings cybersecurity news and community research into an installable web app built with Next.js and React.
-- **[Lina](https://linahuman.vercel.app/)** is an interactive conversation project with five challenges about trust, memory, and context.
-- **[NetVizor](https://github.com/MuhammadMushabMoidu/NetVizor)** is a Django dashboard for reviewing network security information in one place.
-- **[FLARE VM OVA](https://github.com/MuhammadMushabMoidu/FlareVM.ova)** documents a preconfigured Windows lab for malware analysis and digital forensics.
-- **[Digital Forensics Fundamentals](https://muhammadmushabmoidu.github.io/forensic_webinar/)** is a web presentation for Abhinav Manoj’s digital forensics webinar.
-
-[Browse all public repositories](https://github.com/MuhammadMushabMoidu?tab=repositories)
-
-<img src="./assets/section-divider.svg" alt="" width="920">
-
-## Experience
-
-**Security Researcher Intern · Offenso Hackers Academy**  
-June–November 2026 · Research & Development
-
-Researched vulnerabilities, developed CTF exercises, managed training labs, and supported network and server operations.
-
-**R&D Contributor · Offenso Hackers Academy**  
-September 2025–June 2026 · Research & Development
-
-Contributed to web development and cybersecurity events, helped maintain CTF environments, and wrote scripts for recurring tasks.
-
-## Tools I work with
-
-- **Web development** — JavaScript, Python, HTML, CSS, React, Next.js, Node.js, Express, and Socket.IO.
-- **Application and network security** — web and API testing, vulnerability research, Burp Suite, Postman, Nmap, and Linux and Windows lab environments.
-- **Security operations and forensics** — log analysis, Wazuh, Splunk, FLARE VM, and isolated virtual machines.
+- **Browser and application security.** Browser-extension manifests, permission review, web and API testing, and vulnerability research. I use Burp Suite and Postman for application work and Nmap for network discovery in labs.
+- **Web development.** JavaScript, HTML, and CSS for web interfaces. React and Next.js for web apps, Node.js and Socket.IO for live events, and Python for desktop tools and Django projects.
+- **Security labs and forensics.** Windows and Linux lab environments, virtual machines, and FLARE VM. My security operations practice includes log analysis with Wazuh and Splunk.
 
 ## Education and credentials
 
-- **Bachelor of Computer Applications**, Yenepoya University · 2025–present.
-- **Advanced Diploma in Information Security (ADIS)**, Offenso Hackers Academy · July 2026.
-- **Security Researcher Internship Certificate** and **Certificate of Appreciation for R&D contributions**, Offenso Hackers Academy · November 2026.
+- **Bachelor of Computer Applications** · Yenepoya University · 2025–present
+- **Advanced Diploma in Information Security** · Offenso Hackers Academy · July 2026
 
-[Read more about my credentials](https://muhammadmushabmoidu.pages.dev/#credentials)
+[View my credentials](https://muhammadmushabmoidu.pages.dev/#credentials)
 
-<img src="./assets/section-divider.svg" alt="" width="920">
+<img src="./assets/section-divider.svg" width="920" alt="">
 
-## GitHub activity
+## Contact
 
-<a href="https://github.com/MuhammadMushabMoidu?tab=overview"><img src="./assets/github-activity.svg" alt="56 public GitHub contributions from January through November 29, 2026" width="920"></a>
-
-Snapshot through November 29, 2026. [Open the GitHub overview for current activity](https://github.com/MuhammadMushabMoidu?tab=overview).
-
-## Get in touch
-
-For questions about a project, open an issue in its repository. For research or web development collaborations, [email me](mailto:m.mushab313@gmail.com) or [find me on LinkedIn](https://www.linkedin.com/in/muhammad-mushab-moidu/).
+For project questions, open an issue in the corresponding repository. For collaboration on security tools, labs, or real-time web apps, [email me](mailto:m.mushab313@gmail.com) or [reach me on LinkedIn](https://www.linkedin.com/in/muhammad-mushab-moidu/).

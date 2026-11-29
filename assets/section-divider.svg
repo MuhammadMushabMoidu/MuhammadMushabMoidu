@@ -1,29 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="24" viewBox="0 0 920 24" aria-hidden="true">
   <defs>
-    <linearGradient id="line">
-      <stop stop-color="#6285dc" stop-opacity=".4"/>
-      <stop offset=".5" stop-color="#8aace4" stop-opacity=".5"/>
-      <stop offset="1" stop-color="#64bfa8" stop-opacity=".4"/>
-    </linearGradient>
-    <linearGradient id="sweep">
-      <stop stop-color="#6a8df0" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#6a8df0"/>
-      <stop offset="1" stop-color="#61cfb1" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="track"><rect x="0" y="8" width="920" height="8"/></clipPath>
+    <linearGradient id="track"><stop stop-color="#77a79c" stop-opacity=".12"/><stop offset=".5" stop-color="#77a79c" stop-opacity=".6"/><stop offset="1" stop-color="#77a79c" stop-opacity=".12"/></linearGradient>
+    <linearGradient id="ribbon"><stop stop-color="#4f9b8b"/><stop offset=".54" stop-color="#73b7a8"/><stop offset="1" stop-color="#dd996e"/></linearGradient>
     <style>
-      .sweep { animation: sweep 7s cubic-bezier(.43, .05, .55, .95) infinite; }
-      @keyframes sweep {
-        0%, 14% { transform: translateX(-160px); }
-        74%, 100% { transform: translateX(920px); }
-      }
-      @media (prefers-reduced-motion: reduce) {
-        .sweep { animation: none; transform: translateX(380px); }
-      }
+      .dash { animation: journey 6s ease-in-out infinite; }
+      @keyframes journey { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(110px); } }
+      @media (prefers-reduced-motion: reduce) { .dash { animation: none; } }
     </style>
   </defs>
-  <path d="M1 12h918" stroke="url(#line)" stroke-width="1.5" stroke-linecap="round"/>
-  <g clip-path="url(#track)">
-    <rect class="sweep" x="0" y="10.5" width="160" height="3" rx="1.5" fill="url(#sweep)"/>
+  <path d="M6 12h908" stroke="url(#track)" stroke-width="1.5" stroke-linecap="round"/>
+  <g class="dash">
+    <path d="M345 12h106" stroke="url(#ribbon)" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="456" cy="12" r="2.5" fill="#dd996e"/>
   </g>
 </svg>

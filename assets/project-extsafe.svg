@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="454" height="132" viewBox="0 0 454 132" role="img" aria-labelledby="title description">
+  <title id="title">Extsafe</title>
+  <desc id="description">Browser extension review</desc>
+  <style>
+    svg { --ink: #172334; --subtle: #485b6b; --canvas: #f5f8fa; --edge: #d5e0e6; --accent: #0f776f; }
+    text { font-family: 'Segoe UI', Arial, sans-serif; }
+    .frame { fill: var(--canvas); stroke: var(--edge); }
+    .accent-panel { fill: var(--accent); opacity: .10; }
+    .title { fill: var(--ink); font-size: 27px; font-weight: 700; letter-spacing: -.6px; }
+    .compact { display: none; }
+    .subtitle { fill: var(--subtle); font-size: 17px; }
+    .window { fill: var(--canvas); stroke: var(--accent); stroke-opacity: .55; }
+    .detail, .highlight, .bloom { fill: none; stroke: var(--accent); stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
+    .detail { opacity: .66; }
+    .highlight { stroke-width: 3; stroke-dasharray: 43; }
+    .check { animation: check 4.8s ease-in-out infinite; }
+    .bloom { transform-box: fill-box; transform-origin: center; animation: ripple 4.8s ease-out infinite; }
+    .bar { fill: var(--accent); }
+    .bar-one, .bar-two, .bar-three { transform-box: fill-box; transform-origin: center bottom; animation: bars 4.8s ease-in-out infinite; }
+    .bar-two { animation-delay: -.45s; }
+    .bar-three { animation-delay: -.9s; }
+    .glyph { fill: var(--accent); font-size: 22px; font-weight: 700; text-anchor: middle; }
+    .tile { animation: bob 4.8s ease-in-out infinite; }
+    .second { animation-delay: -2.4s; }
+    @keyframes check { 0%, 100% { stroke-dashoffset: 0; } 50% { stroke-dashoffset: 21; } }
+    @keyframes ripple { 0%, 100% { opacity: .06; transform: scale(.8); } 42% { opacity: .32; } 75% { opacity: .03; transform: scale(1.45); } }
+    @keyframes bars { 50% { transform: scaleY(.56); } }
+    @keyframes bob { 50% { transform: translateY(-5px); } }
+    @media (max-width: 235px) {
+      .title { font-size: 39px; transform: translateY(14px); }
+      .title-wide { display: none; }
+      .compact { display: inline; }
+      .subtitle { display: none; }
+    }
+    @media (prefers-color-scheme: dark) {
+      svg { --ink: #ecf5f8; --subtle: #b2c5ce; --canvas: #172631; --edge: #344758; --accent: #61d0bc; }
+      .accent-panel { opacity: .14; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .check, .bloom, .bar, .tile { animation: none; }
+      .bloom { opacity: .18; }
+    }
+  </style>
+  <rect class="frame" x=".5" y=".5" width="453" height="131" rx="16"/>
+  <rect class="accent-panel" x="330" y="13" width="111" height="106" rx="12"/>
+  <path d="M31 29h23" stroke="var(--accent)" stroke-width="3" stroke-linecap="round"/>
+  <text class="title" x="28" y="66">Extsafe</text>
+  <text class="subtitle" x="29" y="94">Browser extension review</text>
+  <g transform="translate(335 21)">
+    <rect class="window" x="3" y="11" width="93" height="68" rx="11"/>
+      <path class="detail" d="M4 29h91M16 22h1m7 0h1m7 0h1m-15 22h28M17 54h23M17 64h16"/>
+      <path class="highlight check" d="m54 56 9 9 17-19"/>
+      <circle class="bloom" cx="66" cy="57" r="21"/>
+  </g>
+</svg>
