@@ -2,7 +2,7 @@
   <title id="title">SmartBuzzer</title>
   <desc id="description">Real-time multiplayer quizzes</desc>
   <style>
-    svg { --ink: #172334; --subtle: #485b6b; --canvas: #f5f8fa; --edge: #d5e0e6; --accent: #a44a13; }
+    svg { --ink: #1d2d51; --subtle: #4b6189; --canvas: #f3f6ff; --edge: #d0ddf4; --accent: #84612d; }
     text { font-family: 'Segoe UI', Arial, sans-serif; }
     .frame { fill: var(--canvas); stroke: var(--edge); }
     .accent-panel { fill: var(--accent); opacity: .10; }
@@ -11,7 +11,7 @@
     .subtitle { fill: var(--subtle); font-size: 17px; }
     .cartoon { stroke: #29444d; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
     .arrow, .highlight { fill: none; stroke: var(--accent); stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
-    .highlight { stroke: #397569; stroke-dasharray: 23; }
+    .highlight { stroke: #3b5794; stroke-dasharray: 23; }
     .check { animation: check 4.8s ease-in-out infinite; }
     .blink { transform-box: fill-box; transform-origin: center; animation: blink 4.8s linear infinite; }
     .press { animation: press 4.8s ease-in-out infinite; }
@@ -35,7 +35,7 @@
       .subtitle { display: none; }
     }
     @media (prefers-color-scheme: dark) {
-      svg { --ink: #ecf5f8; --subtle: #b2c5ce; --canvas: #172631; --edge: #344758; --accent: #f0a76b; }
+      svg { --ink: #f2f5ff; --subtle: #bacbe9; --canvas: #192847; --edge: #3a507b; --accent: #edca89; }
       .accent-panel { opacity: .14; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -52,7 +52,7 @@
       <path class="cartoon" d="M22 62c0-12 10-19 22-19s22 7 22 19c0 6-10 11-22 11s-22-5-22-11Z" fill="#f3b286"/>
       <path d="M29 58c2-5 7-8 14-8" fill="none" stroke="#ffe8d4" stroke-width="2.3" stroke-linecap="round"/>
       <g class="press">
-        <path class="cartoon" d="m85 19-3 21c-.6 4-3 7-8 8l-17 4c-4 1-7-1-7-4 0-2 2-4 5-5l9-3-16-7c-3-1-4-4-3-6 1-2 4-3 7-2l17 7 4-17Z" fill="#a7dccb"/>
+        <path class="cartoon" d="m85 19-3 21c-.6 4-3 7-8 8l-17 4c-4 1-7-1-7-4 0-2 2-4 5-5l9-3-16-7c-3-1-4-4-3-6 1-2 4-3 7-2l17 7 4-17Z" fill="#a4c1f0"/>
         <path class="cartoon" d="m71 17 2-8 18 4-2 8Z" fill="#c5b4ee"/>
       </g>
       <path class="spark" d="M25 34l-4-4m-4 12-7-1m24-10 1-6" fill="none" stroke="#e69964" stroke-width="2.5" stroke-linecap="round"/>

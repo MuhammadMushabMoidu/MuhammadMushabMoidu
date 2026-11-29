@@ -2,11 +2,11 @@
   <!-- Technology marks from Devicon. See technology-icons-LICENSE.txt. -->
   <title id="title">Burp Suite, Postman, Splunk</title>
   <style>
-    .tile { fill: #f8fbfc; stroke: #d3e3e5; }
-    .label { fill: #334755; font: 600 13px 'Segoe UI', Arial, sans-serif; text-anchor: middle; }
+    .tile { fill: #f8faff; stroke: #d4def4; }
+    .label { fill: #3b5076; font: 600 13px 'Segoe UI', Arial, sans-serif; text-anchor: middle; }
     @media (prefers-color-scheme: dark) {
-      .tile { fill: #eaf2f1; stroke: #5b7477; }
-      .label { fill: #d3e7e2; }
+      .tile { fill: #edf2ff; stroke: #6279aa; }
+      .label { fill: #d8e3fb; }
     }
     @media (max-width: 370px) {
       .label { font-size: 15.5px; }

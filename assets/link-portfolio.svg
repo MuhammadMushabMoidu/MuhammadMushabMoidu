@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="124" height="35" viewBox="0 0 124 35" role="img" aria-labelledby="title">
   <title id="title">Portfolio</title>
   <style>
-    .frame { fill: #eff8f5; stroke: #bad8cf; }
-    .glyph { fill: none; stroke: #227b69; stroke-width: 1.55; stroke-linecap: round; stroke-linejoin: round; }
-    .label { fill: #204d45; font: 650 13px 'Segoe UI', Arial, sans-serif; }
+    .frame { fill: #eef3ff; stroke: #bbcbed; }
+    .glyph { fill: none; stroke: #375ca7; stroke-width: 1.55; stroke-linecap: round; stroke-linejoin: round; }
+    .label { fill: #263f75; font: 650 13px 'Segoe UI', Arial, sans-serif; }
     @media (prefers-color-scheme: dark) {
-      .frame { fill: #1b3431; stroke: #406960; }
-      .glyph { stroke: #91d9c9; }
-      .label { fill: #d2f0e7; }
+      .frame { fill: #1c2d51; stroke: #49639a; }
+      .glyph { stroke: #e3c18a; }
+      .label { fill: #e4ecff; }
     }
   </style>
   <rect class="frame" x=".5" y=".5" width="123" height="34" rx="10"/>

@@ -1,4 +1,9 @@
-<h1><img src="./assets/profile-header.svg" width="920" alt="Muhammad Mushab Moidu — Security research and web development"></h1>
+<h1>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-header-blue-still.png">
+    <img src="./assets/profile-header-blue.png" width="920" alt="Muhammad Mushab Moidu — Security research and web development. A cartoon developer types at a laptop, then looks up and waves.">
+  </picture>
+</h1>
 
 <p align="center">
   <a href="https://muhammadmushabmoidu.pages.dev/"><img src="./assets/link-portfolio.svg" width="124" alt="Portfolio"></a>

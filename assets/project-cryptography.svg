@@ -2,7 +2,7 @@
   <title id="title">Cryptography Challenges</title>
   <desc id="description">Ten hands-on puzzles</desc>
   <style>
-    svg { --ink: #172334; --subtle: #485b6b; --canvas: #f5f8fa; --edge: #d5e0e6; --accent: #654cac; }
+    svg { --ink: #1d2d51; --subtle: #4b6189; --canvas: #f3f6ff; --edge: #d0ddf4; --accent: #654cac; }
     text { font-family: 'Segoe UI', Arial, sans-serif; }
     .frame { fill: var(--canvas); stroke: var(--edge); }
     .accent-panel { fill: var(--accent); opacity: .10; }
@@ -12,7 +12,7 @@
     .subtitle { fill: var(--subtle); font-size: 17px; }
     .cartoon { stroke: #29444d; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
     .arrow, .highlight { fill: none; stroke: var(--accent); stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
-    .highlight { stroke: #397569; stroke-dasharray: 23; }
+    .highlight { stroke: #3b5794; stroke-dasharray: 23; }
     .check { animation: check 4.8s ease-in-out infinite; }
     .blink { transform-box: fill-box; transform-origin: center; animation: blink 4.8s linear infinite; }
     .press { animation: press 4.8s ease-in-out infinite; }
@@ -36,7 +36,7 @@
       .subtitle { display: none; }
     }
     @media (prefers-color-scheme: dark) {
-      svg { --ink: #ecf5f8; --subtle: #b2c5ce; --canvas: #172631; --edge: #344758; --accent: #b9a3f7; }
+      svg { --ink: #f2f5ff; --subtle: #bacbe9; --canvas: #192847; --edge: #3a507b; --accent: #b9a3f7; }
       .accent-panel { opacity: .14; }
     }
     @media (prefers-reduced-motion: reduce) {

@@ -1,37 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="104" viewBox="0 0 320 104" aria-hidden="true">
   <style>
-    svg { --aura: #e1f0e9; }
-    .outline { stroke: #25444b; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
-    .wave { transform-origin: 194px 74px; animation: wave 4.4s ease-in-out infinite; }
-    .blink { transform-box: fill-box; transform-origin: center; animation: blink 4.4s linear infinite; }
-    .spark { transform-box: fill-box; transform-origin: center; animation: spark 4.4s ease-in-out infinite; }
-    @keyframes wave { 12%, 32% { transform: rotate(-14deg); } 22%, 42% { transform: rotate(14deg); } 56% { transform: rotate(0); } }
-    @keyframes blink { 0%, 51%, 57%, 100% { transform: scaleY(1); } 54% { transform: scaleY(.14); } }
-    @keyframes spark { 20%, 39% { transform: scale(1.27); } }
-    @media (prefers-color-scheme: dark) { svg { --aura: #234640; } }
-    @media (prefers-reduced-motion: reduce) { .wave, .blink, .spark { animation: none; } }
+    svg { --aura: #e6eeff; --track: #a8bdee; }
+    .outline { stroke: #22345d; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+    .bubble { animation: float 4.5s ease-in-out infinite; }
+    .check { stroke-dasharray: 21; animation: confirm 4.5s ease-in-out infinite; }
+    .star { transform-box: fill-box; transform-origin: center; animation: twinkle 4.5s ease-in-out infinite; }
+    .star-alt { animation-delay: -.8s; }
+    @keyframes float { 50% { transform: translateY(-5px); } }
+    @keyframes confirm { 0%, 100% { stroke-dashoffset: 0; } 35% { stroke-dashoffset: 21; } 64% { stroke-dashoffset: 0; } }
+    @keyframes twinkle { 50% { transform: scale(1.28) rotate(10deg); opacity: .62; } }
+    @media (prefers-color-scheme: dark) { svg { --aura: #20375e; --track: #7b97d6; } }
+    @media (prefers-reduced-motion: reduce) { .bubble, .check, .star { animation: none; } }
   </style>
-  <ellipse cx="159" cy="56" rx="102" ry="42" fill="var(--aura)"/>
-  <path d="M79 92h161" stroke="#79ae9f" stroke-width="2" stroke-linecap="round" opacity=".64"/>
-  <path class="spark" d="M99 34c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10Z" fill="#c0a8ed"/>
-  <g class="wave">
-    <path d="M192 75c14-4 21-13 22-22" fill="none" stroke="#25444b" stroke-width="8" stroke-linecap="round"/>
-    <path d="M192 75c14-4 21-13 22-22" fill="none" stroke="#a5ddcc" stroke-width="4.5" stroke-linecap="round"/>
-    <path class="outline" d="M209 54c-2-3-3-7-2-11 1-2 3-2 4 1l2 3 2-10c1-4 5-3 5 0v9l3-5c2-3 5-1 4 2l-2 9c-1 5-5 8-9 8-3 0-6-2-7-6Z" fill="#a5ddcc"/>
-    <path d="M226 30l4-4m1 11 6-1" stroke="#eba77d" stroke-linecap="round" stroke-width="2"/>
+  <ellipse cx="160" cy="55" rx="100" ry="41" fill="var(--aura)"/>
+  <path d="M76 92h169" stroke="var(--track)" stroke-width="2" stroke-linecap="round"/>
+  <path class="star" d="M101 30c1 6 3 8 9 9-6 1-8 3-9 9-1-6-3-8-9-9 6-1 8-3 9-9Z" fill="#e4bc79"/>
+  <path class="star star-alt" d="M221 54c.8 4 2.5 5.7 6.6 6.5-4.1.8-5.8 2.5-6.6 6.6-.8-4.1-2.5-5.8-6.6-6.6 4.1-.8 5.8-2.5 6.6-6.5Z" fill="#a8bafa"/>
+  <rect class="outline" x="113" y="33" width="93" height="51" rx="7" fill="#9fb9f9"/>
+  <rect x="118" y="38" width="83" height="38" rx="4" fill="#faf5e9"/>
+  <path d="M125 48h38m-38 9h25m-25 9h32" stroke="#829bd5" stroke-width="2.4" stroke-linecap="round"/>
+  <path class="outline" d="M101 82h117v4c0 3-4 5-8 5H109c-4 0-8-2-8-5Z" fill="#b9cdf8"/>
+  <g class="bubble">
+    <path class="outline" d="M183 17h32c4 0 6 3 6 6v15c0 4-2 6-6 6h-13l-7 7v-7h-12c-4 0-6-2-6-6V23c0-3 2-6 6-6Z" fill="#efcf95"/>
+    <path class="check" d="m192 30 5 5 9-10" fill="none" stroke="#765538" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <path class="outline" d="M142 89v-9c0-12 9-21 21-21h12c12 0 21 9 21 21v9Z" fill="#f5bd92"/>
-  <path class="outline" d="M166 31v-8l-5-5" fill="none"/>
-  <circle class="outline" cx="160" cy="16" r="4" fill="#ffd1a0"/>
-  <rect class="outline" x="131" y="41" width="13" height="22" rx="6" fill="#f7b68c"/>
-  <rect class="outline" x="189" y="41" width="13" height="22" rx="6" fill="#f7b68c"/>
-  <rect class="outline" x="139" y="28" width="56" height="48" rx="15" fill="#9cdac5"/>
-  <rect class="outline" x="146" y="35" width="42" height="33" rx="10" fill="#f4fff8"/>
-  <g class="blink" fill="#2d5355">
-    <rect x="157" y="46" width="4" height="7" rx="2"/>
-    <rect x="174" y="46" width="4" height="7" rx="2"/>
-  </g>
-  <path d="M164 55q3.5 4.5 7 0" fill="none" stroke="#2d5355" stroke-width="1.6" stroke-linecap="round"/>
-  <path class="outline" d="M117 62h43c2 0 4 1 4 3l6 19h9v6h-59l-6-24c-.5-2 1-4 3-4Z" fill="#d4c7f6"/>
-  <circle cx="142" cy="75" r="3.5" fill="#faf5ff"/>
 </svg>

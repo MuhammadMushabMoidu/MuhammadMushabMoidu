@@ -2,7 +2,7 @@
   <title id="title">Extsafe</title>
   <desc id="description">Browser extension review</desc>
   <style>
-    svg { --ink: #172334; --subtle: #485b6b; --canvas: #f5f8fa; --edge: #d5e0e6; --accent: #0f776f; }
+    svg { --ink: #1d2d51; --subtle: #4b6189; --canvas: #f3f6ff; --edge: #d0ddf4; --accent: #3e64b8; }
     text { font-family: 'Segoe UI', Arial, sans-serif; }
     .frame { fill: var(--canvas); stroke: var(--edge); }
     .accent-panel { fill: var(--accent); opacity: .10; }
@@ -11,7 +11,7 @@
     .subtitle { fill: var(--subtle); font-size: 17px; }
     .cartoon { stroke: #29444d; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
     .arrow, .highlight { fill: none; stroke: var(--accent); stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
-    .highlight { stroke: #397569; stroke-dasharray: 23; }
+    .highlight { stroke: #3b5794; stroke-dasharray: 23; }
     .check { animation: check 4.8s ease-in-out infinite; }
     .blink { transform-box: fill-box; transform-origin: center; animation: blink 4.8s linear infinite; }
     .press { animation: press 4.8s ease-in-out infinite; }
@@ -35,7 +35,7 @@
       .subtitle { display: none; }
     }
     @media (prefers-color-scheme: dark) {
-      svg { --ink: #ecf5f8; --subtle: #b2c5ce; --canvas: #172631; --edge: #344758; --accent: #61d0bc; }
+      svg { --ink: #f2f5ff; --subtle: #bacbe9; --canvas: #192847; --edge: #3a507b; --accent: #a0b9f5; }
       .accent-panel { opacity: .14; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -48,13 +48,13 @@
   <text class="title" x="28" y="66">Extsafe</text>
   <text class="subtitle" x="29" y="94">Browser extension review</text>
   <g transform="translate(335 21)">
-    <rect class="cartoon" x="5" y="13" width="78" height="60" rx="11" fill="#a5ddca"/>
-      <rect x="11" y="32" width="66" height="35" rx="5" fill="#ebfbf5"/>
+    <rect class="cartoon" x="5" y="13" width="78" height="60" rx="11" fill="#adc7f8"/>
+      <rect x="11" y="32" width="66" height="35" rx="5" fill="#eff3ff"/>
       <circle cx="16" cy="23" r="2.2" fill="#f7a181"/>
       <circle cx="23" cy="23" r="2.2" fill="#ffca93"/>
-      <circle cx="30" cy="23" r="2.2" fill="#518f7e"/>
-      <g class="blink" fill="#2e6057"><circle cx="26" cy="48" r="2"/><circle cx="41" cy="48" r="2"/></g>
-      <path d="M30 54q4 5 8 0" fill="none" stroke="#2e6057" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="30" cy="23" r="2.2" fill="#597ac7"/>
+      <g class="blink" fill="#3a558b"><circle cx="26" cy="48" r="2"/><circle cx="41" cy="48" r="2"/></g>
+      <path d="M30 54q4 5 8 0" fill="none" stroke="#3a558b" stroke-width="1.8" stroke-linecap="round"/>
       <path class="cartoon" d="M73 38c5 5 12 7 18 8v11c0 10-7 17-18 23-11-6-18-13-18-23V46c6-1 13-3 18-8Z" fill="#f4d099"/>
       <path class="highlight check" d="m66 58 5 5 9-10"/>
   </g>

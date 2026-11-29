@@ -2,7 +2,7 @@
   <title id="title">Event Score Control</title>
   <desc id="description">Live event leaderboards</desc>
   <style>
-    svg { --ink: #172334; --subtle: #485b6b; --canvas: #f5f8fa; --edge: #d5e0e6; --accent: #305db2; }
+    svg { --ink: #1d2d51; --subtle: #4b6189; --canvas: #f3f6ff; --edge: #d0ddf4; --accent: #305db2; }
     text { font-family: 'Segoe UI', Arial, sans-serif; }
     .frame { fill: var(--canvas); stroke: var(--edge); }
     .accent-panel { fill: var(--accent); opacity: .10; }
@@ -11,7 +11,7 @@
     .subtitle { fill: var(--subtle); font-size: 17px; }
     .cartoon { stroke: #29444d; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
     .arrow, .highlight { fill: none; stroke: var(--accent); stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
-    .highlight { stroke: #397569; stroke-dasharray: 23; }
+    .highlight { stroke: #3b5794; stroke-dasharray: 23; }
     .check { animation: check 4.8s ease-in-out infinite; }
     .blink { transform-box: fill-box; transform-origin: center; animation: blink 4.8s linear infinite; }
     .press { animation: press 4.8s ease-in-out infinite; }
@@ -35,7 +35,7 @@
       .subtitle { display: none; }
     }
     @media (prefers-color-scheme: dark) {
-      svg { --ink: #ecf5f8; --subtle: #b2c5ce; --canvas: #172631; --edge: #344758; --accent: #8cacf9; }
+      svg { --ink: #f2f5ff; --subtle: #bacbe9; --canvas: #192847; --edge: #3a507b; --accent: #8cacf9; }
       .accent-panel { opacity: .14; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -53,7 +53,7 @@
       <rect class="cartoon" x="6" y="13" width="88" height="58" rx="10" fill="#a7c7f8"/>
       <rect x="12" y="19" width="76" height="45" rx="5" fill="#f5f8ff"/>
       <path d="M19 57h62m-62-29h15" fill="none" stroke="#8295c1" stroke-width="1.7" stroke-linecap="round"/>
-      <rect class="bar-one" x="23" y="43" width="12" height="14" rx="3" fill="#7eb8aa"/>
+      <rect class="bar-one" x="23" y="43" width="12" height="14" rx="3" fill="#88aaf0"/>
       <rect class="bar-two" x="44" y="34" width="12" height="23" rx="3" fill="#b2a2e6"/>
       <rect class="bar-three" x="65" y="27" width="12" height="30" rx="3" fill="#e7a47c"/>
       <path class="spark" d="M89 1c1 5 3 7 8 8-5 1-7 3-8 8-1-5-3-7-8-8 5-1 7-3 8-8Z" fill="#f1be77"/>
