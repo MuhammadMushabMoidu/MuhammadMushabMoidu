@@ -1,22 +1,29 @@
 <h1>
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-header-blue-still.png">
-    <img src="./assets/profile-header-blue.png" width="920" alt="Muhammad Mushab Moidu — Security research and web development. A cartoon developer types at a laptop, then looks up and waves.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-portrait-still.png">
+    <img src="./assets/profile-portrait.png" width="920" alt="Muhammad Mushab Moidu — Cybersecurity researcher, penetration tester, and developer. A cartoon portrait smiles and winks inside a gold ring.">
   </picture>
 </h1>
 
 <p align="center">
-  <a href="https://muhammadmushabmoidu.pages.dev/"><img src="./assets/link-portfolio.svg" width="124" alt="Portfolio"></a>
-  <a href="https://muhammadmushabmoidu.pages.dev/resume/muhammad-mushab-moidu-resume.pdf"><img src="./assets/link-resume.svg" width="124" alt="Résumé (PDF)"></a>
-  <a href="https://www.linkedin.com/in/muhammad-mushab-moidu/"><img src="./assets/link-linkedin.svg" width="124" alt="LinkedIn"></a>
-  <a href="mailto:m.mushab313@gmail.com"><img src="./assets/link-email.svg" width="124" alt="Email"></a>
+  <a href="https://muhammadmushabmoidu.pages.dev/"><img src="./assets/gold-portfolio.png" width="76" alt="Open my portfolio"></a>
+  <a href="https://github.com/MuhammadMushabMoidu?tab=repositories"><img src="./assets/gold-github.png" width="76" alt="Browse my GitHub repositories"></a>
+  <a href="https://www.linkedin.com/in/muhammad-mushab-moidu/"><img src="./assets/gold-linkedin.png" width="76" alt="Connect on LinkedIn"></a>
+  <a href="mailto:m.mushab313@gmail.com"><img src="./assets/gold-email.png" width="76" alt="Email me"></a>
+</p>
+
+<p align="center">
+  <a href="https://muhammadmushabmoidu.github.io/Extsafe/"><img src="./assets/action-extsafe.png" width="220" alt="Try Extsafe — open the web scanner"></a>
+  <a href="#featured-work"><img src="./assets/action-projects.png" width="220" alt="Explore my featured projects"></a>
 </p>
 
 ## About me
 
-I’m **Muhammad Mushab Moidu**, a cybersecurity researcher and web developer based in **Kasaragod, Kerala, India** <img src="./assets/flag-india.svg" width="21" alt="">. I build tools that make browser-extension permissions easier to understand, web apps that respond in real time, and labs and challenges for hands-on security practice.
+I’m **Muhammad Mushab Moidu**, a cybersecurity researcher, penetration tester, and developer based in **Kasaragod, Kerala, India** <img src="./assets/flag-india.svg" width="21" alt="">.
 
-[Featured work](#featured-work) · [Tech stack](#tech-stack) · [Security and research](#security-and-research) · [Learning journey](#learning-journey) · [Contact](#contact)
+My interests include vulnerability assessment, web and API security, and understanding how applications, networks, and systems behave. I combine that research with software development to build security tools, live web apps, conversational AI projects, and hands-on training labs.
+
+[Featured work](#featured-work) · [Tech stack](#tech-stack) · [Technical interests](#areas-of-technical-interest) · [Learning journey](#learning-journey) · [Contact](#contact)
 
 <table width="100%">
   <tr>
@@ -27,6 +34,7 @@ I’m **Muhammad Mushab Moidu**, a cybersecurity researcher and web developer ba
         <li>Node.js and Socket.IO apps for live events</li>
         <li>Python tooling and Django dashboards</li>
         <li>React and Next.js web applications</li>
+        <li>AI applications, automation, and infrastructure</li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -36,6 +44,7 @@ I’m **Muhammad Mushab Moidu**, a cybersecurity researcher and web developer ba
         <li>Web, API, and network security research</li>
         <li>Cryptography challenges and CTF lab development</li>
         <li>Windows malware analysis and digital forensics labs</li>
+        <li>Penetration testing and vulnerability assessment</li>
       </ul>
     </td>
   </tr>
@@ -76,13 +85,16 @@ I’m **Muhammad Mushab Moidu**, a cybersecurity researcher and web developer ba
   </tr>
 </table>
 
-### More projects
+### Security research and learning projects
 
-- **MEANWHILE** collects cybersecurity news and community research in an installable app built with Next.js and React. [Open MEANWHILE](https://meanwhils.vercel.app/)
-- **Lina** explores trust, memory, and context through five interactive conversation challenges. [Open Lina](https://linahuman.vercel.app/)
-- **NetVizor** brings network-security information together in a Django dashboard. [View the repository](https://github.com/MuhammadMushabMoidu/NetVizor)
-- **FLARE VM OVA** documents a preconfigured Windows virtual machine for malware analysis and digital forensics practice. [View the lab repository](https://github.com/MuhammadMushabMoidu/FlareVM.ova)
-- **Digital Forensics Fundamentals** is a web presentation for Abhinav Manoj’s digital forensics webinar. [View the presentation](https://muhammadmushabmoidu.github.io/forensic_webinar/)
+- **NetVizor** organizes network security information in a web dashboard built with Python and Django. [View the repository](https://github.com/MuhammadMushabMoidu/NetVizor)
+- **FLARE VM OVA** is a preconfigured Windows virtual machine for setting up an isolated malware analysis and digital forensics lab. [View the lab repository](https://github.com/MuhammadMushabMoidu/FlareVM.ova)
+- **Digital Forensics Fundamentals** is an interactive web presentation for Abhinav Manoj’s digital forensics webinar. [View the presentation](https://muhammadmushabmoidu.github.io/forensic_webinar/)
+
+### Web and AI projects
+
+- **MEANWHILE** is an installable platform for cybersecurity news, community research, and an AI research assistant. It uses Next.js and React with Tailwind CSS, Firebase Authentication, and Cloud Firestore. [Open MEANWHILE](https://meanwhils.vercel.app/)
+- **Lina AI** is an interactive Next.js and React app that explores trust, memory, and context through five conversational AI challenges. [Open Lina AI](https://linahuman.vercel.app/)
 
 [Browse all repositories](https://github.com/MuhammadMushabMoidu?tab=repositories)
 
@@ -91,16 +103,18 @@ I’m **Muhammad Mushab Moidu**, a cybersecurity researcher and web developer ba
 ## Tech stack
 
 <h3 align="center">Languages and markup</h3>
-<p align="center"><img src="./assets/tools-languages.svg" width="344" alt="Python, JavaScript, HTML5, and CSS3"></p>
+<p align="center"><img src="./assets/tools-languages.svg" width="430" alt="Python, JavaScript, Bash, HTML5, and CSS3"></p>
 
 <h3 align="center">Web development</h3>
-<p align="center"><img src="./assets/tools-web.svg" width="516" alt="React, Next.js, Node.js, Express, Django, and Socket.IO"></p>
+<p align="center"><img src="./assets/tools-web.svg" width="344" alt="React, Next.js, Node.js, Express, Django, Tailwind CSS, and Socket.IO"></p>
 
 <h3 align="center">Development workflow</h3>
-<p align="center"><img src="./assets/tools-workflow.svg" width="344" alt="Docker, Git, GitHub, and Linux"></p>
+<p align="center"><img src="./assets/tools-workflow.svg" width="516" alt="Docker, Git, GitHub, Linux, Windows, and Firebase"></p>
 
 <h3 align="center">Security and observability</h3>
-<p align="center"><img src="./assets/tools-security.svg" width="258" alt="Burp Suite, Postman, and Splunk"></p>
+<p align="center"><img src="./assets/tools-security.svg" width="344" alt="Kali Linux, Burp Suite, Postman, and Splunk"></p>
+
+<p align="center"><kbd>Nmap</kbd> · <kbd>Metasploit</kbd> · <kbd>Wireshark</kbd> · <kbd>Wazuh</kbd></p>
 
 <details>
 <summary><strong>View the toolkit and how I use it</strong></summary>
@@ -112,15 +126,31 @@ I’m **Muhammad Mushab Moidu**, a cybersecurity researcher and web developer ba
 | Security operations | Wazuh and Splunk for log review, SIEM fundamentals, and reporting. |
 | Digital forensics | Isolated Windows virtual machines and FLARE VM for malware analysis and evidence-handling practice. |
 
+**Additional tools used in security training and labs**
+
+`Hashcat` · `Nuclei` · `Mimikatz` · `SQLMap` · `Hydra` · `Nessus` · `Gobuster` · `FFUF` · `Nikto` · `Impacket` · `Kerbrute` · `LinPEAS`
+
 </details>
 
 <img src="./assets/section-divider.svg" width="920" alt="">
 
-## Security and research
+## Areas of technical interest
 
-- **Browser extensions.** In Extsafe, I make permissions and site access visible in the report so readers can compare what an extension asks for with what it is meant to do.
-- **Web and network security.** My research and practice cover application and API security, network behavior, vulnerability assessment, and technical reporting.
-- **Labs and learning material.** I create cryptography challenges and use isolated lab environments for malware analysis, log review, and digital forensics practice.
+| Domain | Focus |
+| --- | --- |
+| Application security | Web and API security, browser extensions, and vulnerability assessment |
+| Network security | TCP/IP, network analysis, and administration |
+| Penetration testing | Reconnaissance and security testing in authorized environments |
+| Malware analysis | FLARE VM and isolated Windows labs |
+| Digital forensics | Windows artifacts and evidence analysis |
+| Security operations | SIEM, log analysis, and security monitoring |
+| Cryptography | Encryption concepts and CTF challenge development |
+| Software development | Web applications, backend services, APIs, and automation |
+| Artificial intelligence | Conversational systems and AI-assisted applications |
+
+## Development and research philosophy
+
+I learn by building, testing, and documenting what I find. I start by understanding how a system works, carry out security testing in authorized environments, and turn the results into practical tools or learning material. I use the same approach when experimenting with AI and automation.
 
 ## Learning journey
 
@@ -138,12 +168,25 @@ flowchart TD
 - **Bachelor of Computer Applications** · Yenepoya University · 2025–present
 - **Advanced Diploma in Information Security** · Offenso Hackers Academy · July 2026. Training covered web, network, wireless, Android, and Active Directory security, plus SIEM, SOC fundamentals, and reporting.
 
-[View education and credentials](https://muhammadmushabmoidu.pages.dev/#credentials)
+[View education and credentials](https://muhammadmushabmoidu.pages.dev/#credentials) · [View my résumé (PDF)](https://muhammadmushabmoidu.pages.dev/resume/muhammad-mushab-moidu-resume.pdf)
+
+<img src="./assets/section-divider.svg" width="920" alt="">
+
+## GitHub statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=MuhammadMushabMoidu&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" width="390" alt="GitHub statistics for Muhammad Mushab Moidu">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadMushabMoidu&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" width="300" alt="Most-used languages in my public GitHub repositories">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=MuhammadMushabMoidu&amp;theme=tokyonight&amp;hide_border=true" width="590" alt="GitHub contribution streak">
+</p>
 
 <img src="./assets/section-divider.svg" width="920" alt="">
 
 ## Contact
 
-For project questions, open an issue in the repository. For collaboration on browser security tools, training labs, or real-time web apps, [email me](mailto:m.mushab313@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/muhammad-mushab-moidu/).
+I’m interested in collaborating on security research, software development, browser security tools, AI applications, and training labs. For project questions, open an issue in the repository. For collaboration, [email me](mailto:m.mushab313@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/muhammad-mushab-moidu/).
 
 <p align="center"><img src="./assets/cartoon-signoff.svg" width="290" alt=""></p>
