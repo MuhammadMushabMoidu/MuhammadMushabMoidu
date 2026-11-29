@@ -4,10 +4,10 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/cartoon-scene-mobile-still.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/cartoon-scene-wide-still.png">
-    <source media="(max-width: 640px)" srcset="./assets/cartoon-scene-mobile.png">
-    <img src="./assets/cartoon-scene-wide.png" width="100%" alt="A cartoon developer looks up from a laptop and waves between two illustrated project windows.">
+    <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/headphone-scene-mobile-still.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/headphone-scene-wide-still.png">
+    <source media="(max-width: 640px)" srcset="./assets/headphone-scene-mobile.png">
+    <img src="./assets/headphone-scene-wide.png" width="100%" alt="A blue-shirted cartoon character in a white beanie and headphones nods between a code window and an animated audio waveform.">
   </picture>
 </p>
 
