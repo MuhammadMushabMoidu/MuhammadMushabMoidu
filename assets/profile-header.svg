@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="304" viewBox="0 0 920 304" role="img" aria-labelledby="title description">
+  <title id="title">Muhammad Mushab Moidu</title>
+  <desc id="description">Cybersecurity and web tools. Mint and amber signals move along intersecting routes on a dark grid.</desc>
+  <defs>
+    <linearGradient id="surface" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101b21"/>
+      <stop offset="1" stop-color="#0b141a"/>
+    </linearGradient>
+    <radialGradient id="field" cx="76%" cy="43%" r="49%">
+      <stop stop-color="#173c3b" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#173c3b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0H0V22" fill="none" stroke="#9eddd3" stroke-opacity=".11"/>
+    </pattern>
+    <clipPath id="plot">
+      <rect x="510" y="36" width="365" height="232" rx="13"/>
+    </clipPath>
+    <style>
+      .name { font-family: 'Segoe UI', Arial, sans-serif; }
+      .label { font: 600 13px 'SFMono-Regular', Consolas, monospace; letter-spacing: 2px; }
+      .route { fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .signal { animation: travel 5.8s linear infinite; stroke-width: 2.5; stroke-dasharray: 11 89; }
+      .signal-alt { animation-duration: 7.4s; animation-delay: -2.3s; stroke-dasharray: 7 93; }
+      .ring { transform-box: fill-box; transform-origin: center; animation: pulse 3.7s ease-out infinite; }
+      .ring-alt { animation-delay: -1.65s; }
+      @keyframes travel {
+        to { stroke-dashoffset: -100; }
+      }
+      @keyframes pulse {
+        0% { opacity: 0; transform: scale(.78); }
+        20% { opacity: .6; }
+        73%, 100% { opacity: 0; transform: scale(1.75); }
+      }
+      @media (max-width: 520px) {
+        .label { font-size: 22px; letter-spacing: .8px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .signal, .ring { animation: none; }
+        .signal-alt { stroke-dashoffset: -28; }
+        .ring { opacity: .35; }
+      }
+    </style>
+  </defs>
+
+  <rect x=".5" y=".5" width="919" height="303" rx="24" fill="url(#surface)" stroke="#3d555b"/>
+  <rect x="1" y="1" width="918" height="302" rx="24" fill="url(#field)"/>
+
+  <g transform="translate(46 0)">
+    <path d="M0 65h14M7 58v14" stroke="#82f4c6" stroke-width="1.6" stroke-linecap="round"/>
+    <text class="label" x="26" y="70" fill="#a5cec6">SECURITY &amp; WEB TOOLS</text>
+    <text class="name" x="-3" y="144" fill="#f3faf8" font-size="58" font-weight="700" letter-spacing="-2.5">Muhammad</text>
+    <text class="name" x="-3" y="206" fill="#f3faf8" font-size="58" font-weight="700" letter-spacing="-2.5">Mushab Moidu</text>
+    <path d="M0 239h395" stroke="#355451"/>
+    <path d="M0 239h39" stroke="#82f4c6" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <g clip-path="url(#plot)">
+    <rect x="510" y="36" width="365" height="232" fill="#0c181e"/>
+    <rect x="510" y="36" width="365" height="232" fill="url(#grid)"/>
+    <path d="M531 152h324m-162-95v190" fill="none" stroke="#61908c" stroke-opacity=".32" stroke-dasharray="3 6"/>
+
+    <path class="route" d="M519 202h43l51-51h41l37-37h45l37-37h80" stroke="#3f826d"/>
+    <path class="route" d="M531 90h42l31 31h50l70 70h39l42 42h57" stroke="#8d7755"/>
+    <path class="route" d="M559 239h50l47-47m87-54 37 37h70" stroke="#375c60"/>
+    <path class="route signal" pathLength="100" d="M519 202h43l51-51h41l37-37h45l37-37h80" stroke="#82f4c6"/>
+    <path class="route signal signal-alt" pathLength="100" d="M531 90h42l31 31h50l70 70h39l42 42h57" stroke="#ffd48b"/>
+
+    <g fill="#0c181e" stroke-width="1.5">
+      <circle cx="559" cy="239" r="3" stroke="#61908c"/>
+      <circle cx="850" cy="175" r="3" stroke="#61908c"/>
+      <circle cx="853" cy="77" r="4" stroke="#82f4c6"/>
+      <circle cx="531" cy="90" r="4" stroke="#ffd48b"/>
+    </g>
+    <g fill="none" stroke-width="1.3">
+      <circle class="ring" cx="613" cy="151" r="10" stroke="#82f4c6"/>
+      <circle class="ring ring-alt" cx="763" cy="191" r="10" stroke="#ffd48b"/>
+    </g>
+    <circle cx="613" cy="151" r="4" fill="#82f4c6"/>
+    <circle cx="763" cy="191" r="4" fill="#ffd48b"/>
+  </g>
+  <rect x="510.5" y="36.5" width="364" height="231" rx="13" fill="none" stroke="#365653"/>
+</svg>
