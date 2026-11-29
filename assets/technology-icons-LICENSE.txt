@@ -1,5 +1,10 @@
-Technology marks in tools-*.svg are from Devicon.
+Devicon marks in tools-*.svg:
 https://github.com/devicons/devicon/tree/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6
+
+The Wireshark and Metasploit marks are from Simple Icons (CC0-1.0).
+https://github.com/simple-icons/simple-icons/tree/2890d4bd37a8a7262442a0d558325cd040217522
+
+The Nmap and Wazuh tiles use original pictograms.
 
 The MIT License (MIT)
 

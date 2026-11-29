@@ -13,38 +13,40 @@
 </p>
 
 <p align="center">
-  <a href="https://muhammadmushabmoidu.github.io/Extsafe/"><img src="./assets/action-extsafe.png" width="220" alt="Try Extsafe — open the web scanner"></a>
-  <a href="#featured-work"><img src="./assets/action-projects.png" width="220" alt="Explore my featured projects"></a>
+  <a href="https://meanwhils.vercel.app/"><img src="./assets/action-meanwhile.png" width="220" alt="Open MEANWHILE — security news and AI"></a>
+  <a href="https://linahuman.vercel.app/"><img src="./assets/action-lina.png" width="220" alt="Try Lina AI — conversation challenges"></a>
 </p>
 
 ## About me
 
-I’m **Muhammad Mushab Moidu**, a cybersecurity researcher, penetration tester, and developer based in **Kasaragod, Kerala, India** <img src="./assets/flag-india.svg" width="21" alt="">.
+I’m **Muhammad Mushab Moidu**, a **cybersecurity researcher and penetration tester** based in **Kasaragod, Kerala, India** <img src="./assets/flag-india.svg" width="21" alt="">.
 
-My interests include vulnerability assessment, web and API security, and understanding how applications, networks, and systems behave. I combine that research with software development to build security tools, live web apps, conversational AI projects, and hands-on training labs.
+My training and research work have been in cybersecurity. I completed an **Advanced Diploma in Information Security** and worked in research and development at **Offenso Hackers Academy**, including a Security Researcher internship. My work included vulnerability research, CTF challenge development, training labs, and network and server support.
+
+**Web development is my second focus.** I use it to build practical security tools, real-time event software, and conversational AI applications.
 
 [Featured work](#featured-work) · [Tech stack](#tech-stack) · [Technical interests](#areas-of-technical-interest) · [Learning journey](#learning-journey) · [Contact](#contact)
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>⚙️ Engineering</h3>
+      <h3>🛡️ Cybersecurity</h3>
       <ul>
-        <li>Browser-based tools and reporting interfaces</li>
-        <li>Node.js and Socket.IO apps for live events</li>
-        <li>Python tooling and Django dashboards</li>
-        <li>React and Next.js web applications</li>
-        <li>AI applications, automation, and infrastructure</li>
+        <li>Web, API, and network security research</li>
+        <li>Penetration testing and vulnerability assessment</li>
+        <li>Browser-extension permission and site-access review</li>
+        <li>CTF challenges and security lab development</li>
+        <li>Malware analysis, digital forensics, and log review</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>🛡️ Security and labs</h3>
+      <h3>⚙️ Web development</h3>
       <ul>
-        <li>Browser-extension permission and site-access review</li>
-        <li>Web, API, and network security research</li>
-        <li>Cryptography challenges and CTF lab development</li>
-        <li>Windows malware analysis and digital forensics labs</li>
-        <li>Penetration testing and vulnerability assessment</li>
+        <li>Browser-based tools and reporting interfaces</li>
+        <li>React and Next.js web applications</li>
+        <li>Node.js and Socket.IO apps for live events</li>
+        <li>Python tooling and Django dashboards</li>
+        <li>AI applications and workflow automation</li>
       </ul>
     </td>
   </tr>
@@ -57,30 +59,44 @@ My interests include vulnerability assessment, web and API security, and underst
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
+      <a href="https://meanwhils.vercel.app/"><img src="./assets/project-meanwhile.svg" width="100%" alt="MEANWHILE — cybersecurity intelligence"></a>
+      <p>An installable app that brings together cybersecurity news, community research, and an AI research assistant. Firebase Authentication handles sign-in, and Cloud Firestore stores app data.</p>
+      <p><code>Next.js</code> <code>React</code> <code>Tailwind CSS</code> <code>Firebase</code> <code>Firestore</code></p>
+      <p><a href="https://meanwhils.vercel.app/">Open MEANWHILE</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://linahuman.vercel.app/"><img src="./assets/project-lina-ai.svg" width="100%" alt="Lina AI — five conversational AI challenges"></a>
+      <p>A conversational AI app with five scenarios that explore trust, memory, and context. The challenges let visitors see how changes in a conversation affect the interaction.</p>
+      <p><code>Next.js</code> <code>React</code> <code>Conversational AI</code></p>
+      <p><a href="https://linahuman.vercel.app/">Try Lina AI</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/MuhammadMushabMoidu/Extsafe"><img src="./assets/project-extsafe.svg" width="100%" alt="Extsafe — browser extension review"></a>
       <p>Reviews extension permissions, site access, and code findings. The web scanner accepts packages and supported Firefox Add-ons links. The Python desktop tool reviews installed extensions and exports findings as JSON.</p>
       <p><code>JavaScript</code> <code>Python</code> <code>JSON</code></p>
       <p><a href="https://github.com/MuhammadMushabMoidu/Extsafe">Repository</a> · <a href="https://muhammadmushabmoidu.github.io/Extsafe/">Web scanner</a></p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/MuhammadMushabMoidu/TOP-10-Cryptography-CTF-Challenges"><img src="./assets/project-cryptography.svg" width="100%" alt="Cryptography Challenges — ten hands-on puzzles"></a>
+      <p>Ten hands-on cryptography challenges for CTF practice. Each puzzle has its own folder and materials, from <em>Cursed Grimoire</em> to <em>Abyssal Oracle</em>.</p>
+      <p><code>Cryptography</code> <code>CTF</code> <code>Challenge design</code></p>
+      <p><a href="https://github.com/MuhammadMushabMoidu/TOP-10-Cryptography-CTF-Challenges">Browse challenges</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/MuhammadMushabMoidu/event-score-control"><img src="./assets/project-event-score.svg" width="100%" alt="Event Score Control — live event leaderboards"></a>
       <p>A competition portal for live rankings, schedules, countdowns, and announcements. Organizers update data in Google Sheets and manage what the audience sees from a control panel.</p>
       <p><code>JavaScript</code> <code>HTML</code> <code>CSS</code> <code>Google Sheets</code></p>
       <p><a href="https://github.com/MuhammadMushabMoidu/event-score-control">Repository</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/MuhammadMushabMoidu/smart-buzzer-system"><img src="./assets/project-smartbuzzer.svg" width="100%" alt="SmartBuzzer — real-time multiplayer quizzes"></a>
       <p>A multiplayer quiz buzzer with separate host and player views. Socket.IO delivers buzzes in real time so the host can coordinate each round from one screen.</p>
       <p><code>Node.js</code> <code>Express</code> <code>Socket.IO</code></p>
       <p><a href="https://github.com/MuhammadMushabMoidu/smart-buzzer-system">Repository</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/MuhammadMushabMoidu/TOP-10-Cryptography-CTF-Challenges"><img src="./assets/project-cryptography.svg" width="100%" alt="Cryptography Challenges — ten hands-on puzzles"></a>
-      <p>Ten hands-on cryptography challenges for CTF practice. Each puzzle has its own folder and materials, from <em>Cursed Grimoire</em> to <em>Abyssal Oracle</em>.</p>
-      <p><code>Cryptography</code> <code>CTF</code> <code>Challenge design</code></p>
-      <p><a href="https://github.com/MuhammadMushabMoidu/TOP-10-Cryptography-CTF-Challenges">Browse challenges</a></p>
     </td>
   </tr>
 </table>
@@ -91,30 +107,14 @@ My interests include vulnerability assessment, web and API security, and underst
 - **FLARE VM OVA** is a preconfigured Windows virtual machine for setting up an isolated malware analysis and digital forensics lab. [View the lab repository](https://github.com/MuhammadMushabMoidu/FlareVM.ova)
 - **Digital Forensics Fundamentals** is an interactive web presentation for Abhinav Manoj’s digital forensics webinar. [View the presentation](https://muhammadmushabmoidu.github.io/forensic_webinar/)
 
-### Web and AI projects
-
-- **MEANWHILE** is an installable platform for cybersecurity news, community research, and an AI research assistant. It uses Next.js and React with Tailwind CSS, Firebase Authentication, and Cloud Firestore. [Open MEANWHILE](https://meanwhils.vercel.app/)
-- **Lina AI** is an interactive Next.js and React app that explores trust, memory, and context through five conversational AI challenges. [Open Lina AI](https://linahuman.vercel.app/)
-
 [Browse all repositories](https://github.com/MuhammadMushabMoidu?tab=repositories)
 
 <img src="./assets/section-divider.svg" width="920" alt="">
 
 ## Tech stack
 
-<h3 align="center">Languages and markup</h3>
-<p align="center"><img src="./assets/tools-languages.svg" width="430" alt="Python, JavaScript, Bash, HTML5, and CSS3"></p>
-
-<h3 align="center">Web development</h3>
-<p align="center"><img src="./assets/tools-web.svg" width="344" alt="React, Next.js, Node.js, Express, Django, Tailwind CSS, and Socket.IO"></p>
-
-<h3 align="center">Development workflow</h3>
-<p align="center"><img src="./assets/tools-workflow.svg" width="516" alt="Docker, Git, GitHub, Linux, Windows, and Firebase"></p>
-
-<h3 align="center">Security and observability</h3>
-<p align="center"><img src="./assets/tools-security.svg" width="344" alt="Kali Linux, Burp Suite, Postman, and Splunk"></p>
-
-<p align="center"><kbd>Nmap</kbd> · <kbd>Metasploit</kbd> · <kbd>Wireshark</kbd> · <kbd>Wazuh</kbd></p>
+<h3 align="center">Cybersecurity and penetration testing</h3>
+<p align="center"><img src="./assets/tools-security.svg" width="344" alt="Kali Linux, Burp Suite, Nmap, Wireshark, Metasploit, Wazuh, Splunk, and Postman"></p>
 
 <details>
 <summary><strong>View the toolkit and how I use it</strong></summary>
@@ -122,7 +122,7 @@ My interests include vulnerability assessment, web and API security, and underst
 | Area | Tools and use |
 | --- | --- |
 | Web and API review | Burp Suite and Postman for inspecting requests and responses in authorized environments. |
-| Network labs | Nmap, TCP/IP, Linux, and Windows for learning how services and hosts behave in a lab. |
+| Network labs | Nmap and Wireshark for studying hosts, services, and TCP/IP traffic in a lab. |
 | Security operations | Wazuh and Splunk for log review, SIEM fundamentals, and reporting. |
 | Digital forensics | Isolated Windows virtual machines and FLARE VM for malware analysis and evidence-handling practice. |
 
@@ -131,6 +131,15 @@ My interests include vulnerability assessment, web and API security, and underst
 `Hashcat` · `Nuclei` · `Mimikatz` · `SQLMap` · `Hydra` · `Nessus` · `Gobuster` · `FFUF` · `Nikto` · `Impacket` · `Kerbrute` · `LinPEAS`
 
 </details>
+
+<h3 align="center">Programming and scripting</h3>
+<p align="center"><img src="./assets/tools-languages.svg" width="430" alt="Python, JavaScript, Bash, HTML5, and CSS3"></p>
+
+<h3 align="center">Web development</h3>
+<p align="center"><img src="./assets/tools-web.svg" width="344" alt="React, Next.js, Node.js, Express, Django, Tailwind CSS, and Socket.IO"></p>
+
+<h3 align="center">Platforms and development workflow</h3>
+<p align="center"><img src="./assets/tools-workflow.svg" width="516" alt="Docker, Git, GitHub, Linux, Windows, and Firebase"></p>
 
 <img src="./assets/section-divider.svg" width="920" alt="">
 
@@ -156,17 +165,17 @@ I learn by building, testing, and documenting what I find. I start by understand
 
 ```mermaid
 flowchart TD
-    A[Computer applications] --> C[Web development]
     B[Information security] --> D[Security research and labs]
-    C --> E[Event Score Control and SmartBuzzer]
     D --> F[Extsafe browser extension review]
     D --> G[Cryptography challenges and FLARE VM]
+    A[Computer applications] --> C[Web development]
+    C --> E[MEANWHILE and Lina AI]
 ```
 
 ### Education and credentials
 
-- **Bachelor of Computer Applications** · Yenepoya University · 2025–present
 - **Advanced Diploma in Information Security** · Offenso Hackers Academy · July 2026. Training covered web, network, wireless, Android, and Active Directory security, plus SIEM, SOC fundamentals, and reporting.
+- **Bachelor of Computer Applications** · Yenepoya University · 2025–present
 
 [View education and credentials](https://muhammadmushabmoidu.pages.dev/#credentials) · [View my résumé (PDF)](https://muhammadmushabmoidu.pages.dev/resume/muhammad-mushab-moidu-resume.pdf)
 
