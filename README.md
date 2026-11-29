@@ -63,15 +63,15 @@ My training and research work have been in cybersecurity. I completed an **Advan
 <h2 align="center">Featured work</h2>
 
 <div align="center">
-<table align="center">
+<table align="center" width="100%">
   <tbody>
   <tr>
-    <td width="330" valign="top" align="center">
-      <a href="https://meanwhils.vercel.app/"><img src="./assets/project-meanwhile.svg" width="280" alt="MEANWHILE — cybersecurity intelligence"></a>
+    <td width="50%" valign="top" align="center">
+      <a href="https://meanwhils.vercel.app/"><img src="./assets/project-meanwhile.svg" width="100%" alt="MEANWHILE — cybersecurity intelligence"></a>
       <p>An installable app for security news and community research, with an AI research assistant. Firebase Auth handles sign-in, and Cloud Firestore stores app data.</p>
     </td>
-    <td width="330" valign="top" align="center">
-      <a href="https://linahuman.vercel.app/"><img src="./assets/project-lina-ai.svg" width="280" alt="Lina AI — five conversational AI challenges"></a>
+    <td width="50%" valign="top" align="center">
+      <a href="https://linahuman.vercel.app/"><img src="./assets/project-lina-ai.svg" width="100%" alt="Lina AI — five conversational AI challenges"></a>
       <p>A chat AI app with five challenges about trust, memory, and context. Visitors can see how their responses change the conversation.</p>
     </td>
   </tr>
@@ -89,11 +89,11 @@ My training and research work have been in cybersecurity. I completed an **Advan
   <tbody>
   <tr>
     <td valign="top" align="center">
-      <a href="https://github.com/MuhammadMushabMoidu/Extsafe"><img src="./assets/project-extsafe.svg" width="280" alt="Extsafe — browser extension review"></a>
+      <a href="https://github.com/MuhammadMushabMoidu/Extsafe"><img src="./assets/project-extsafe.svg" width="100%" alt="Extsafe — browser extension review"></a>
       <p>Reviews extension permissions, site access, and code findings. The web scanner accepts packages and supported Firefox Add-ons links. The Python desktop tool reviews installed extensions and exports findings as JSON.</p>
     </td>
     <td valign="top" align="center">
-      <a href="https://github.com/MuhammadMushabMoidu/TOP-10-Cryptography-CTF-Challenges"><img src="./assets/project-cryptography.svg" width="280" alt="Cryptography Challenges — ten hands-on puzzles"></a>
+      <a href="https://github.com/MuhammadMushabMoidu/TOP-10-Cryptography-CTF-Challenges"><img src="./assets/project-cryptography.svg" width="100%" alt="Cryptography Challenges — ten hands-on puzzles"></a>
       <p>Ten hands-on cryptography challenges for CTF practice. Each puzzle has its own folder and materials, from <em>Cursed Grimoire</em> to <em>Abyssal Oracle</em>.</p>
     </td>
   </tr>
@@ -111,11 +111,11 @@ My training and research work have been in cybersecurity. I completed an **Advan
   <tbody>
   <tr>
     <td valign="top" align="center">
-      <a href="https://github.com/MuhammadMushabMoidu/event-score-control"><img src="./assets/project-event-score.svg" width="280" alt="Event Score Control — live event leaderboards"></a>
+      <a href="https://github.com/MuhammadMushabMoidu/event-score-control"><img src="./assets/project-event-score.svg" width="100%" alt="Event Score Control — live event leaderboards"></a>
       <p>A competition portal for live rankings, schedules, countdowns, and notices. Organizers update data in Google Sheets and manage what the audience sees from a control panel.</p>
     </td>
     <td valign="top" align="center">
-      <a href="https://github.com/MuhammadMushabMoidu/smart-buzzer-system"><img src="./assets/project-smartbuzzer.svg" width="280" alt="SmartBuzzer — real-time multiplayer quizzes"></a>
+      <a href="https://github.com/MuhammadMushabMoidu/smart-buzzer-system"><img src="./assets/project-smartbuzzer.svg" width="100%" alt="SmartBuzzer — real-time multiplayer quizzes"></a>
       <p>A multiplayer quiz buzzer with separate host and player views. Socket.IO delivers buzzes in real time so the host can coordinate each round from one screen.</p>
     </td>
   </tr>
