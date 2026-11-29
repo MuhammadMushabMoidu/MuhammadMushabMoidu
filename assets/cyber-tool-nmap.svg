@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="70" height="91" viewBox="8 0 70 91" role="img" aria-labelledby="title">
+  <title id="title">Nmap</title>
+  <style>
+    .tile { fill: #f8faff; stroke: #b9cbea; }
+    .label { fill: #273f6a; font: 650 13.5px 'Segoe UI', Arial, sans-serif; text-anchor: middle; }
+    @media (prefers-color-scheme: dark) {
+      .tile { fill: #edf2ff; stroke: #7793c8; }
+      .label { fill: #e2eaff; }
+    }
+  </style>
+  <g transform="translate(13 0)">
+    <rect class="tile" x=".5" y=".5" width="59" height="59" rx="14"/>
+    <svg x="11" y="11" width="38" height="38" viewBox="0 0 24 24" preserveAspectRatio="xMidYMid meet"><g fill="none" stroke="#305DB6" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M2.3 12s3.3-5.3 9.7-5.3 9.7 5.3 9.7 5.3-3.3 5.3-9.7 5.3S2.3 12 2.3 12Z"/><circle cx="12" cy="12" r="2.75"/><path d="M12 2.5v2m0 15v2M3 5l1.4 1.4m15.2 11.2L21 19"/></g></svg>
+    <text class="label" x="30" y="80">Nmap</text>
+  </g>
+</svg>
