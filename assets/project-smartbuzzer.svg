@@ -9,21 +9,23 @@
     .title { fill: var(--ink); font-size: 27px; font-weight: 700; letter-spacing: -.6px; }
     .compact { display: none; }
     .subtitle { fill: var(--subtle); font-size: 17px; }
-    .window { fill: var(--canvas); stroke: var(--accent); stroke-opacity: .55; }
-    .detail, .highlight, .bloom { fill: none; stroke: var(--accent); stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
-    .detail { opacity: .66; }
-    .highlight { stroke-width: 3; stroke-dasharray: 43; }
+    .cartoon { stroke: #29444d; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .arrow, .highlight { fill: none; stroke: var(--accent); stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
+    .highlight { stroke: #397569; stroke-dasharray: 23; }
     .check { animation: check 4.8s ease-in-out infinite; }
-    .bloom { transform-box: fill-box; transform-origin: center; animation: ripple 4.8s ease-out infinite; }
-    .bar { fill: var(--accent); }
+    .blink { transform-box: fill-box; transform-origin: center; animation: blink 4.8s linear infinite; }
+    .press { animation: press 4.8s ease-in-out infinite; }
+    .spark { transform-box: fill-box; transform-origin: center; animation: spark 4.8s ease-in-out infinite; }
     .bar-one, .bar-two, .bar-three { transform-box: fill-box; transform-origin: center bottom; animation: bars 4.8s ease-in-out infinite; }
     .bar-two { animation-delay: -.45s; }
     .bar-three { animation-delay: -.9s; }
-    .glyph { fill: var(--accent); font-size: 22px; font-weight: 700; text-anchor: middle; }
+    .glyph { fill: #333753; font-size: 22px; font-weight: 700; text-anchor: middle; }
     .tile { animation: bob 4.8s ease-in-out infinite; }
     .second { animation-delay: -2.4s; }
-    @keyframes check { 0%, 100% { stroke-dashoffset: 0; } 50% { stroke-dashoffset: 21; } }
-    @keyframes ripple { 0%, 100% { opacity: .06; transform: scale(.8); } 42% { opacity: .32; } 75% { opacity: .03; transform: scale(1.45); } }
+    @keyframes check { 0%, 100% { stroke-dashoffset: 0; } 50% { stroke-dashoffset: 12; } }
+    @keyframes blink { 0%, 39%, 45%, 100% { transform: scaleY(1); } 42% { transform: scaleY(.12); } }
+    @keyframes press { 36%, 60% { transform: translate(-5px, 9px); } }
+    @keyframes spark { 48% { transform: scale(1.24); opacity: .58; } }
     @keyframes bars { 50% { transform: scaleY(.56); } }
     @keyframes bob { 50% { transform: translateY(-5px); } }
     @media (max-width: 235px) {
@@ -37,8 +39,7 @@
       .accent-panel { opacity: .14; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .check, .bloom, .bar, .tile { animation: none; }
-      .bloom { opacity: .18; }
+      .check, .blink, .press, .spark, .bar-one, .bar-two, .bar-three, .tile { animation: none; }
     }
   </style>
   <rect class="frame" x=".5" y=".5" width="453" height="131" rx="16"/>
@@ -47,10 +48,13 @@
   <text class="title" x="28" y="66">SmartBuzzer</text>
   <text class="subtitle" x="29" y="94">Real-time multiplayer quizzes</text>
   <g transform="translate(335 21)">
-    <circle class="window" cx="50" cy="46" r="34"/>
-      <circle class="bloom" cx="50" cy="46" r="26"/>
-      <circle class="detail" cx="50" cy="46" r="22"/>
-      <circle class="bar" cx="50" cy="46" r="14"/>
-      <path class="detail" d="M9 46h5m72 0h5M50 5v5m0 72v5"/>
+    <ellipse class="cartoon" cx="44" cy="65" rx="31" ry="15" fill="#d5c5f6"/>
+      <path class="cartoon" d="M22 62c0-12 10-19 22-19s22 7 22 19c0 6-10 11-22 11s-22-5-22-11Z" fill="#f3b286"/>
+      <path d="M29 58c2-5 7-8 14-8" fill="none" stroke="#ffe8d4" stroke-width="2.3" stroke-linecap="round"/>
+      <g class="press">
+        <path class="cartoon" d="m85 19-3 21c-.6 4-3 7-8 8l-17 4c-4 1-7-1-7-4 0-2 2-4 5-5l9-3-16-7c-3-1-4-4-3-6 1-2 4-3 7-2l17 7 4-17Z" fill="#a7dccb"/>
+        <path class="cartoon" d="m71 17 2-8 18 4-2 8Z" fill="#c5b4ee"/>
+      </g>
+      <path class="spark" d="M25 34l-4-4m-4 12-7-1m24-10 1-6" fill="none" stroke="#e69964" stroke-width="2.5" stroke-linecap="round"/>
   </g>
 </svg>

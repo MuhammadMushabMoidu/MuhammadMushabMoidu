@@ -9,21 +9,23 @@
     .title { fill: var(--ink); font-size: 27px; font-weight: 700; letter-spacing: -.6px; }
     .compact { display: none; }
     .subtitle { fill: var(--subtle); font-size: 17px; }
-    .window { fill: var(--canvas); stroke: var(--accent); stroke-opacity: .55; }
-    .detail, .highlight, .bloom { fill: none; stroke: var(--accent); stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
-    .detail { opacity: .66; }
-    .highlight { stroke-width: 3; stroke-dasharray: 43; }
+    .cartoon { stroke: #29444d; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .arrow, .highlight { fill: none; stroke: var(--accent); stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
+    .highlight { stroke: #397569; stroke-dasharray: 23; }
     .check { animation: check 4.8s ease-in-out infinite; }
-    .bloom { transform-box: fill-box; transform-origin: center; animation: ripple 4.8s ease-out infinite; }
-    .bar { fill: var(--accent); }
+    .blink { transform-box: fill-box; transform-origin: center; animation: blink 4.8s linear infinite; }
+    .press { animation: press 4.8s ease-in-out infinite; }
+    .spark { transform-box: fill-box; transform-origin: center; animation: spark 4.8s ease-in-out infinite; }
     .bar-one, .bar-two, .bar-three { transform-box: fill-box; transform-origin: center bottom; animation: bars 4.8s ease-in-out infinite; }
     .bar-two { animation-delay: -.45s; }
     .bar-three { animation-delay: -.9s; }
-    .glyph { fill: var(--accent); font-size: 22px; font-weight: 700; text-anchor: middle; }
+    .glyph { fill: #333753; font-size: 22px; font-weight: 700; text-anchor: middle; }
     .tile { animation: bob 4.8s ease-in-out infinite; }
     .second { animation-delay: -2.4s; }
-    @keyframes check { 0%, 100% { stroke-dashoffset: 0; } 50% { stroke-dashoffset: 21; } }
-    @keyframes ripple { 0%, 100% { opacity: .06; transform: scale(.8); } 42% { opacity: .32; } 75% { opacity: .03; transform: scale(1.45); } }
+    @keyframes check { 0%, 100% { stroke-dashoffset: 0; } 50% { stroke-dashoffset: 12; } }
+    @keyframes blink { 0%, 39%, 45%, 100% { transform: scaleY(1); } 42% { transform: scaleY(.12); } }
+    @keyframes press { 36%, 60% { transform: translate(-5px, 9px); } }
+    @keyframes spark { 48% { transform: scale(1.24); opacity: .58; } }
     @keyframes bars { 50% { transform: scaleY(.56); } }
     @keyframes bob { 50% { transform: translateY(-5px); } }
     @media (max-width: 235px) {
@@ -37,8 +39,7 @@
       .accent-panel { opacity: .14; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .check, .bloom, .bar, .tile { animation: none; }
-      .bloom { opacity: .18; }
+      .check, .blink, .press, .spark, .bar-one, .bar-two, .bar-three, .tile { animation: none; }
     }
   </style>
   <rect class="frame" x=".5" y=".5" width="453" height="131" rx="16"/>
@@ -47,9 +48,14 @@
   <text class="title" x="28" y="66">Extsafe</text>
   <text class="subtitle" x="29" y="94">Browser extension review</text>
   <g transform="translate(335 21)">
-    <rect class="window" x="3" y="11" width="93" height="68" rx="11"/>
-      <path class="detail" d="M4 29h91M16 22h1m7 0h1m7 0h1m-15 22h28M17 54h23M17 64h16"/>
-      <path class="highlight check" d="m54 56 9 9 17-19"/>
-      <circle class="bloom" cx="66" cy="57" r="21"/>
+    <rect class="cartoon" x="5" y="13" width="78" height="60" rx="11" fill="#a5ddca"/>
+      <rect x="11" y="32" width="66" height="35" rx="5" fill="#ebfbf5"/>
+      <circle cx="16" cy="23" r="2.2" fill="#f7a181"/>
+      <circle cx="23" cy="23" r="2.2" fill="#ffca93"/>
+      <circle cx="30" cy="23" r="2.2" fill="#518f7e"/>
+      <g class="blink" fill="#2e6057"><circle cx="26" cy="48" r="2"/><circle cx="41" cy="48" r="2"/></g>
+      <path d="M30 54q4 5 8 0" fill="none" stroke="#2e6057" stroke-width="1.8" stroke-linecap="round"/>
+      <path class="cartoon" d="M73 38c5 5 12 7 18 8v11c0 10-7 17-18 23-11-6-18-13-18-23V46c6-1 13-3 18-8Z" fill="#f4d099"/>
+      <path class="highlight check" d="m66 58 5 5 9-10"/>
   </g>
 </svg>

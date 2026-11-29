@@ -140,3 +140,5 @@ flowchart TD
 ## Contact
 
 For project questions, open an issue in the repository. For collaboration on browser security tools, training labs, or real-time web apps, [email me](mailto:m.mushab313@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/muhammad-mushab-moidu/).
+
+<p align="center"><img src="./assets/cartoon-signoff.svg" width="290" alt=""></p>

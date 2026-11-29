@@ -10,21 +10,23 @@
     .title-long { font-size: 24px; }
     .compact { display: none; }
     .subtitle { fill: var(--subtle); font-size: 17px; }
-    .window { fill: var(--canvas); stroke: var(--accent); stroke-opacity: .55; }
-    .detail, .highlight, .bloom { fill: none; stroke: var(--accent); stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
-    .detail { opacity: .66; }
-    .highlight { stroke-width: 3; stroke-dasharray: 43; }
+    .cartoon { stroke: #29444d; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .arrow, .highlight { fill: none; stroke: var(--accent); stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
+    .highlight { stroke: #397569; stroke-dasharray: 23; }
     .check { animation: check 4.8s ease-in-out infinite; }
-    .bloom { transform-box: fill-box; transform-origin: center; animation: ripple 4.8s ease-out infinite; }
-    .bar { fill: var(--accent); }
+    .blink { transform-box: fill-box; transform-origin: center; animation: blink 4.8s linear infinite; }
+    .press { animation: press 4.8s ease-in-out infinite; }
+    .spark { transform-box: fill-box; transform-origin: center; animation: spark 4.8s ease-in-out infinite; }
     .bar-one, .bar-two, .bar-three { transform-box: fill-box; transform-origin: center bottom; animation: bars 4.8s ease-in-out infinite; }
     .bar-two { animation-delay: -.45s; }
     .bar-three { animation-delay: -.9s; }
-    .glyph { fill: var(--accent); font-size: 22px; font-weight: 700; text-anchor: middle; }
+    .glyph { fill: #333753; font-size: 22px; font-weight: 700; text-anchor: middle; }
     .tile { animation: bob 4.8s ease-in-out infinite; }
     .second { animation-delay: -2.4s; }
-    @keyframes check { 0%, 100% { stroke-dashoffset: 0; } 50% { stroke-dashoffset: 21; } }
-    @keyframes ripple { 0%, 100% { opacity: .06; transform: scale(.8); } 42% { opacity: .32; } 75% { opacity: .03; transform: scale(1.45); } }
+    @keyframes check { 0%, 100% { stroke-dashoffset: 0; } 50% { stroke-dashoffset: 12; } }
+    @keyframes blink { 0%, 39%, 45%, 100% { transform: scaleY(1); } 42% { transform: scaleY(.12); } }
+    @keyframes press { 36%, 60% { transform: translate(-5px, 9px); } }
+    @keyframes spark { 48% { transform: scale(1.24); opacity: .58; } }
     @keyframes bars { 50% { transform: scaleY(.56); } }
     @keyframes bob { 50% { transform: translateY(-5px); } }
     @media (max-width: 235px) {
@@ -38,8 +40,7 @@
       .accent-panel { opacity: .14; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .check, .bloom, .bar, .tile { animation: none; }
-      .bloom { opacity: .18; }
+      .check, .blink, .press, .spark, .bar-one, .bar-two, .bar-three, .tile { animation: none; }
     }
   </style>
   <rect class="frame" x=".5" y=".5" width="453" height="131" rx="16"/>
@@ -50,13 +51,13 @@
   <text class="subtitle" x="29" y="94">Ten hands-on puzzles</text>
   <g transform="translate(335 21)">
     <g class="tile">
-        <rect class="window" x="5" y="30" width="40" height="42" rx="9"/>
+        <rect class="cartoon" x="5" y="30" width="40" height="42" rx="9" fill="#cdbcfa"/>
         <text class="glyph" x="25" y="59">A</text>
       </g>
       <g class="tile second">
-        <rect class="window" x="52" y="19" width="40" height="42" rx="9"/>
+        <rect class="cartoon" x="52" y="19" width="40" height="42" rx="9" fill="#f3cd9e"/>
         <text class="glyph" x="72" y="48">?</text>
       </g>
-      <path class="detail" d="M53 72h34m-8-5 8 5-8 5"/>
+      <path class="arrow" d="M53 72h34m-8-5 8 5-8 5"/>
   </g>
 </svg>
