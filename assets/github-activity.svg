@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="215" viewBox="0 0 920 215" role="img" aria-labelledby="title description">
+  <title id="title">Public GitHub contributions, 2026</title>
+  <desc id="description">56 public contributions through November 29. Jan 5, Feb 0, Mar 0, Apr 19, May 0, Jun 0, Jul 6, Aug 4, Sep 16, Oct 0, Nov 6.</desc>
+  <style>
+    text { font-family: 'Segoe UI', Arial, sans-serif; }
+    .panel { fill: #f5f8ff; stroke: #cbd8f1; }
+    .rule { stroke: #d4dff2; }
+    .total { fill: #192b50; font-size: 63px; font-weight: 700; letter-spacing: -2px; }
+    .label { fill: #435881; font-size: 17px; font-weight: 600; }
+    .year { fill: #4e6590; font-size: 16px; }
+    .track { fill: #e7eefb; }
+    .bar { fill: #5f81e8; transform-box: fill-box; transform-origin: center bottom; animation: rise .8s cubic-bezier(.22, .65, .2, 1) both; }
+    .bar.empty { fill: #bac9e5; animation: none; }
+    .bar.latest { fill: #4ab59c; }
+    .month, .value { text-anchor: middle; fill: #3b517b; font-size: 16px; }
+    .value { font-weight: 600; animation: appear .6s ease both; }
+    @keyframes rise { from { transform: scaleY(.03); opacity: .5; } }
+    @keyframes appear { from { opacity: 0; } }
+    @media (max-width: 550px) {
+      .label, .year, .month, .value { font-size: 21px; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .panel { fill: #182740; stroke: #334a71; }
+      .rule { stroke: #32496e; }
+      .total { fill: #eff4ff; }
+      .label, .year, .month, .value { fill: #c1d0ed; }
+      .track { fill: #223758; }
+      .bar.empty { fill: #405a81; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .bar, .value { animation: none; }
+    }
+  </style>
+  <rect class="panel" x=".5" y=".5" width="919" height="214" rx="21"/>
+  <path class="rule" d="M200 31v154"/>
+  <text class="total" x="33" y="101">56</text>
+  <text class="label" x="38" y="133">Contributions</text>
+  <text class="year" x="38" y="162">2026 · Public</text>
+  <g>
+    <g aria-label="Jan: 5">
+      <rect class="track" x="224" y="64" width="32" height="95" rx="7"/>
+      <rect class="bar" x="224" y="134" width="32" height="25" rx="7" style="animation-delay: 0ms"/>
+      <text class="value" x="240" y="125" style="animation-delay: 0ms">5</text>
+      <text class="month" x="240" y="189">Jan</text>
+    </g>
+    <g aria-label="Feb: 0">
+      <rect class="track" x="283" y="64" width="32" height="95" rx="7"/>
+      <rect class="bar empty" x="283" y="156" width="32" height="3" rx="1.5" style="animation-delay: 55ms"/>
+      <text class="value" x="299" y="147" style="animation-delay: 55ms">0</text>
+      <text class="month" x="299" y="189">Feb</text>
+    </g>
+    <g aria-label="Mar: 0">
+      <rect class="track" x="342" y="64" width="32" height="95" rx="7"/>
+      <rect class="bar empty" x="342" y="156" width="32" height="3" rx="1.5" style="animation-delay: 110ms"/>
+      <text class="value" x="358" y="147" style="animation-delay: 110ms">0</text>
+      <text class="month" x="358" y="189">Mar</text>
+    </g>
+    <g aria-label="Apr: 19">
+      <rect class="track" x="401" y="64" width="32" height="95" rx="7"/>
+      <rect class="bar" x="401" y="65" width="32" height="94" rx="7" style="animation-delay: 165ms"/>
+      <text class="value" x="417" y="56" style="animation-delay: 165ms">19</text>
+      <text class="month" x="417" y="189">Apr</text>
+    </g>
+    <g aria-label="May: 0">
+      <rect class="track" x="460" y="64" width="32" height="95" rx="7"/>
+      <rect class="bar empty" x="460" y="156" width="32" height="3" rx="1.5" style="animation-delay: 220ms"/>
+      <text class="value" x="476" y="147" style="animation-delay: 220ms">0</text>
+      <text class="month" x="476" y="189">May</text>
+    </g>
+    <g aria-label="Jun: 0">
+      <rect class="track" x="519" y="64" width="32" height="95" rx="7"/>
+      <rect class="bar empty" x="519" y="156" width="32" height="3" rx="1.5" style="animation-delay: 275ms"/>
+      <text class="value" x="535" y="147" style="animation-delay: 275ms">0</text>
+      <text class="month" x="535" y="189">Jun</text>
+    </g>
+    <g aria-label="Jul: 6">
+      <rect class="track" x="578" y="64" width="32" height="95" rx="7"/>
+      <rect class="bar" x="578" y="129" width="32" height="30" rx="7" style="animation-delay: 330ms"/>
+      <text class="value" x="594" y="120" style="animation-delay: 330ms">6</text>
+      <text class="month" x="594" y="189">Jul</text>
+    </g>
+    <g aria-label="Aug: 4">
+      <rect class="track" x="637" y="64" width="32" height="95" rx="7"/>
+      <rect class="bar" x="637" y="139" width="32" height="20" rx="7" style="animation-delay: 385ms"/>
+      <text class="value" x="653" y="130" style="animation-delay: 385ms">4</text>
+      <text class="month" x="653" y="189">Aug</text>
+    </g>
+    <g aria-label="Sep: 16">
+      <rect class="track" x="696" y="64" width="32" height="95" rx="7"/>
+      <rect class="bar" x="696" y="80" width="32" height="79" rx="7" style="animation-delay: 440ms"/>
+      <text class="value" x="712" y="71" style="animation-delay: 440ms">16</text>
+      <text class="month" x="712" y="189">Sep</text>
+    </g>
+    <g aria-label="Oct: 0">
+      <rect class="track" x="755" y="64" width="32" height="95" rx="7"/>
+      <rect class="bar empty" x="755" y="156" width="32" height="3" rx="1.5" style="animation-delay: 495ms"/>
+      <text class="value" x="771" y="147" style="animation-delay: 495ms">0</text>
+      <text class="month" x="771" y="189">Oct</text>
+    </g>
+    <g aria-label="Nov: 6">
+      <rect class="track" x="814" y="64" width="32" height="95" rx="7"/>
+      <rect class="bar latest" x="814" y="129" width="32" height="30" rx="7" style="animation-delay: 550ms"/>
+      <text class="value" x="830" y="120" style="animation-delay: 550ms">6</text>
+      <text class="month" x="830" y="189">Nov</text>
+    </g>
+  </g>
+</svg>

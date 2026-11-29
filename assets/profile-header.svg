@@ -1,72 +1,84 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="304" viewBox="0 0 920 304" role="img" aria-labelledby="title description">
   <title id="title">Muhammad Mushab Moidu</title>
-  <desc id="description">Cybersecurity and web development. Dark green, terracotta, and cream paper shapes overlap in a softly animated composition.</desc>
+  <desc id="description">Security research and web development. Rounded blue and mint shapes move gently on a slate-blue background.</desc>
   <defs>
-    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#fbf8f0"/>
-      <stop offset="1" stop-color="#eee5d6"/>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f3f7ff"/>
+      <stop offset="1" stop-color="#dfeaff"/>
     </linearGradient>
-    <linearGradient id="clay" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#e2a589"/>
-      <stop offset="1" stop-color="#b96f58"/>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#829aff"/>
+      <stop offset="1" stop-color="#4167df"/>
     </linearGradient>
-    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#4d6b60"/>
-      <stop offset="1" stop-color="#263e36"/>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#d7faee"/>
+      <stop offset="1" stop-color="#79d9bd"/>
     </linearGradient>
-    <linearGradient id="ivory" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#fffcf3"/>
-      <stop offset="1" stop-color="#d7c5a6"/>
-    </linearGradient>
-    <clipPath id="panel">
-      <rect x="540" y="28" width="352" height="248" rx="10"/>
+    <clipPath id="hero-clip">
+      <rect x=".5" y=".5" width="919" height="303" rx="24"/>
     </clipPath>
     <style>
-      .name { font-family: Georgia, 'Times New Roman', serif; }
-      .subtitle { font: 500 16px 'Segoe UI', Arial, sans-serif; letter-spacing: .06em; }
-      .floating-paper { animation: lift 8s ease-in-out infinite; }
-      .light { fill: none; stroke: #fff4d9; stroke-width: 1.5; stroke-linecap: round; stroke-dasharray: 16 84; opacity: 0; animation: glide 8s ease-in-out infinite; }
-      @keyframes lift {
-        0%, 100% { transform: translateY(0); }
-        50% { transform: translateY(-6px); }
+      .text { font-family: 'Segoe UI', Arial, sans-serif; }
+      .name { fill: #172747; }
+      .role { fill: #3d5278; font-size: 20px; }
+      .outline { stroke: #c2d3f4; }
+      .frame { fill: #f5f8ff; fill-opacity: .57; stroke: #b4c8f3; }
+      .top { animation: float-up 7.5s ease-in-out infinite; }
+      .bottom { animation: float-down 8.5s ease-in-out infinite; }
+      .glint { animation: glint 7.5s ease-in-out infinite; stroke-dasharray: 12 88; }
+      .small-dot { animation: fade 7.5s ease-in-out infinite; }
+      @keyframes float-up { 50% { transform: translateY(-9px); } }
+      @keyframes float-down { 50% { transform: translateY(8px); } }
+      @keyframes glint {
+        0%, 8% { opacity: 0; stroke-dashoffset: 8; }
+        26% { opacity: .8; }
+        72%, 100% { opacity: 0; stroke-dashoffset: -86; }
       }
-      @keyframes glide {
-        0%, 100% { stroke-dashoffset: 20; opacity: 0; }
-        28% { opacity: .8; }
-        72% { stroke-dashoffset: -62; opacity: 0; }
+      @keyframes fade { 50% { opacity: .35; } }
+      @media (max-width: 550px) {
+        .role { font-size: 26px; }
       }
-      @media (max-width: 520px) {
-        .subtitle { font-size: 24px; letter-spacing: .01em; }
+      @media (prefers-color-scheme: dark) {
+        #panel stop:first-child { stop-color: #18243a; }
+        #panel stop:last-child { stop-color: #192e50; }
+        .name { fill: #f3f6ff; }
+        .role { fill: #c3d1ee; }
+        .outline { stroke: #324b76; }
+        .frame { fill: #1c3355; stroke: #425e90; }
       }
       @media (prefers-reduced-motion: reduce) {
-        .floating-paper, .light { animation: none; }
+        .top, .bottom, .glint, .small-dot { animation: none; }
       }
     </style>
   </defs>
 
-  <rect x=".5" y=".5" width="919" height="303" rx="20" fill="url(#paper)" stroke="#d2c4ad"/>
+  <g clip-path="url(#hero-clip)">
+    <rect width="920" height="304" fill="url(#panel)"/>
+    <circle class="outline" cx="869" cy="135" r="223" fill="none" opacity=".61"/>
+    <circle class="outline" cx="869" cy="135" r="255" fill="none" opacity=".47"/>
+    <circle class="outline" cx="869" cy="135" r="289" fill="none" opacity=".35"/>
 
-  <g transform="translate(50 0)">
-    <path d="M1 57h38" stroke="#9f644f" stroke-width="1.6"/>
-    <text class="name" x="-3" y="124" fill="#26382f" font-size="69" letter-spacing="-3">Muhammad</text>
-    <text class="name" x="-3" y="188" fill="#26382f" font-size="69" letter-spacing="-3">Mushab Moidu</text>
-    <text class="subtitle" x="1" y="235" fill="#61564a">Cybersecurity &amp; web development</text>
-  </g>
-
-  <g clip-path="url(#panel)">
-    <rect x="540" y="28" width="352" height="248" fill="#e9deca"/>
-    <circle cx="772" cy="151" r="150" fill="none" stroke="#c2ac8d"/>
-    <circle cx="772" cy="151" r="124" fill="none" stroke="#c2ac8d" stroke-opacity=".57"/>
-    <circle cx="772" cy="151" r="98" fill="none" stroke="#c2ac8d" stroke-opacity=".45"/>
-    <path d="M688 267c-65-38-91-104-61-156 25-44 88-65 151-36-21 74-39 138-90 192Z" fill="url(#clay)"/>
-    <path d="M688 267c104 12 189-42 201-128 6-47-14-86-51-114-86 27-152 115-150 242Z" fill="url(#green)"/>
-    <path d="M688 267c25-105 96-187 160-205M688 267c40-70 92-112 159-128M688 267c43-38 90-59 153-67" fill="none" stroke="#e0ddc2" stroke-opacity=".4"/>
-    <path class="light" pathLength="100" d="M688 267c25-105 96-187 160-205"/>
-    <g class="floating-paper">
-      <path d="M688 267c-51-31-81-87-72-147 8-50 37-88 83-105 46 71 40 174-11 252Z" fill="#584838" opacity=".15" transform="translate(5 6)"/>
-      <path d="M688 267c-51-31-81-87-72-147 8-50 37-88 83-105 46 71 40 174-11 252Z" fill="url(#ivory)"/>
-      <path d="M688 267c-13-76-18-142 11-252M688 267c-28-61-40-106-34-147M688 267c12-46 23-101 22-144" fill="none" stroke="#b19b77" stroke-opacity=".72"/>
+    <g class="text" transform="translate(48 0)">
+      <rect x="2" y="54" width="38" height="4" rx="2" fill="#577ce8"/>
+      <text class="name" x="-1" y="121" font-size="65" font-weight="700" letter-spacing="-3.4">Muhammad</text>
+      <text class="name" x="-1" y="188" font-size="65" font-weight="700" letter-spacing="-3.4">Mushab Moidu</text>
+      <text class="role" x="3" y="239" font-weight="500">Security research &amp; web development</text>
     </g>
+
+    <rect class="frame" x="608.5" y="65.5" width="235" height="179" rx="45" transform="rotate(-13 726 155)"/>
+    <g class="bottom">
+      <rect x="693" y="107" width="160" height="133" rx="45" fill="url(#mint)" transform="rotate(19 773 174)"/>
+      <path d="M747 213c34 20 82 8 99-19" fill="none" stroke="#e9fff6" stroke-opacity=".65" stroke-linecap="round" stroke-width="2"/>
+    </g>
+    <g class="top">
+      <rect x="601" y="74" width="172" height="140" rx="46" fill="url(#blue)" transform="rotate(-18 687 144)"/>
+      <path d="M635 121c25-22 73-35 100-26" fill="none" stroke="#dce5ff" stroke-opacity=".48" stroke-width="2" stroke-linecap="round"/>
+      <path class="glint" pathLength="100" d="M635 121c25-22 73-35 100-26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="0"/>
+      <circle cx="679" cy="153" r="18" fill="#e9efff" opacity=".8"/>
+      <circle cx="706" cy="145" r="7" fill="#e9efff" opacity=".48"/>
+    </g>
+    <circle class="small-dot" cx="851" cy="71" r="7" fill="#6f8de8"/>
+    <circle cx="879" cy="87" r="3.5" fill="#7bd9be"/>
   </g>
-  <rect x="540.5" y="28.5" width="351" height="247" rx="9.5" fill="none" stroke="#ccba9d"/>
+  <rect class="outline" x=".5" y=".5" width="919" height="303" rx="24" fill="none"/>
 </svg>
