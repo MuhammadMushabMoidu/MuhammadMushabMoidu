@@ -4,10 +4,10 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/headphone-scene-mobile-still.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/headphone-scene-wide-still.png">
-    <source media="(max-width: 640px)" srcset="./assets/headphone-scene-mobile.png">
-    <img src="./assets/headphone-scene-wide.png" width="100%" alt="A blue-shirted cartoon character in a white beanie and headphones nods between a code window and an animated audio waveform.">
+    <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/tea-desk-mobile-still.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/tea-desk-wide-still.png">
+    <source media="(max-width: 640px)" srcset="./assets/tea-desk-mobile.png">
+    <img src="./assets/tea-desk-wide.png" width="100%" alt="A cartoon developer in a white beanie and headphones lifts a steaming mug, takes a sip of tea, and sets it down beside a laptop.">
   </picture>
 </p>
 
