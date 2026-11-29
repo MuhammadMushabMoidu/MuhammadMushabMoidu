@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="24" viewBox="0 0 920 24" aria-hidden="true">
   <defs>
-    <linearGradient id="track"><stop stop-color="#77a79c" stop-opacity=".12"/><stop offset=".5" stop-color="#77a79c" stop-opacity=".6"/><stop offset="1" stop-color="#77a79c" stop-opacity=".12"/></linearGradient>
-    <linearGradient id="ribbon"><stop stop-color="#4f9b8b"/><stop offset=".54" stop-color="#73b7a8"/><stop offset="1" stop-color="#dd996e"/></linearGradient>
+    <linearGradient id="track" gradientUnits="userSpaceOnUse" x1="6" x2="914" y1="12" y2="12"><stop stop-color="#77a79c" stop-opacity=".24"/><stop offset=".5" stop-color="#77a79c" stop-opacity=".7"/><stop offset="1" stop-color="#77a79c" stop-opacity=".24"/></linearGradient>
+    <linearGradient id="ribbon" gradientUnits="userSpaceOnUse" x1="345" x2="451" y1="12" y2="12"><stop stop-color="#4f9b8b"/><stop offset=".54" stop-color="#73b7a8"/><stop offset="1" stop-color="#dd996e"/></linearGradient>
     <style>
       .dash { animation: journey 6s ease-in-out infinite; }
       @keyframes journey { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(110px); } }

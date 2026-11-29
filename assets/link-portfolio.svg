@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="35" viewBox="0 0 124 35" role="img" aria-labelledby="title">
+  <title id="title">Portfolio</title>
+  <style>
+    .frame { fill: #eff8f5; stroke: #bad8cf; }
+    .glyph { fill: none; stroke: #227b69; stroke-width: 1.55; stroke-linecap: round; stroke-linejoin: round; }
+    .label { fill: #204d45; font: 650 13px 'Segoe UI', Arial, sans-serif; }
+    @media (prefers-color-scheme: dark) {
+      .frame { fill: #1b3431; stroke: #406960; }
+      .glyph { stroke: #91d9c9; }
+      .label { fill: #d2f0e7; }
+    }
+  </style>
+  <rect class="frame" x=".5" y=".5" width="123" height="34" rx="10"/>
+  <g class="glyph" transform="translate(12 8) scale(.8)"><circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4a13 13 0 0 1 0 16 13 13 0 0 1 0-16Z"/></g>
+  <text class="label" x="39" y="22">Portfolio</text>
+</svg>
